@@ -1,0 +1,79 @@
+[
+  {
+    "assembly": "Assembly-CSharp.dll",
+    "token": 100663817,
+    "method": "System.Void Failbetter.AutoPlayToggle::SetLabelFromPreference()",
+    "index": 6,
+    "source": "Off"
+  },
+  {
+    "assembly": "Assembly-CSharp.dll",
+    "token": 100663817,
+    "method": "System.Void Failbetter.AutoPlayToggle::SetLabelFromPreference()",
+    "index": 8,
+    "source": "On"
+  },
+  {
+    "assembly": "Assembly-CSharp.dll",
+    "token": 100663954,
+    "method": "System.Void Failbetter.GameSlot::InitializeAsEmpty()",
+    "index": 5,
+    "source": "New Game"
+  },
+  {
+    "assembly": "Assembly-CSharp.dll",
+    "token": 100663955,
+    "method": "System.Void Failbetter.GameSlot::InitializeAsFull(Failbetter.Persistence.Data.SaveData)",
+    "index": 5,
+    "source": "Slot {0}"
+  },
+  {
+    "assembly": "Assembly-CSharp.dll",
+    "token": 100663989,
+    "method": "System.Void Failbetter.RestoreBackupSaveConfirmation::OnBackupSaveLoaded(Failbetter.Persistence.Data.SaveData)",
+    "index": 17,
+    "source": "Are you sure you want to restore the backup save?"
+  },
+  {
+    "assembly": "Assembly-CSharp.dll",
+    "token": 100663989,
+    "method": "System.Void Failbetter.RestoreBackupSaveConfirmation::OnBackupSaveLoaded(Failbetter.Persistence.Data.SaveData)",
+    "index": 18,
+    "source": "\nThis will replace the save in slot {0}."
+  },
+  {
+    "assembly": "Failbetter.Codex.Status.dll",
+    "token": 100663324,
+    "method": "System.Void Failbetter.Codex.CodexStatusTabPanel::SetCensusPageTexts()",
+    "index": 16,
+    "source": "census pages"
+  },
+  {
+    "assembly": "Failbetter.Codex.Status.dll",
+    "token": 100663324,
+    "method": "System.Void Failbetter.Codex.CodexStatusTabPanel::SetCensusPageTexts()",
+    "index": 18,
+    "source": "census page"
+  },
+  {
+    "assembly": "Failbetter.Codex.Status.dll",
+    "token": 100663326,
+    "method": "System.Void Failbetter.Codex.CodexStatusTabPanel::SetPenniesTexts()",
+    "index": 16,
+    "source": "pennies"
+  },
+  {
+    "assembly": "Failbetter.Codex.Status.dll",
+    "token": 100663326,
+    "method": "System.Void Failbetter.Codex.CodexStatusTabPanel::SetPenniesTexts()",
+    "index": 18,
+    "source": "penny"
+  },
+  {
+    "assembly": "Failbetter.Notebook.dll",
+    "token": 100663386,
+    "method": "System.Void Failbetter.Notebook.NotebookChoice::OnReturnToPool()",
+    "index": 12,
+    "source": "A question"
+  }
+]

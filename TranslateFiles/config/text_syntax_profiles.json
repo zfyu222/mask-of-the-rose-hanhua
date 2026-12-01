@@ -1,0 +1,270 @@
+{
+  "schema": 1,
+  "records": {},
+  "semantic_cases": {
+    "R0063292_7be7124545": {
+      "source_sha256": "7be71245453df295e8890bd74ece2df1de7dd88893044fcf53b8eb88d144df6c",
+      "evidence": "第 63292 条原文与整轮保护符校验比对，证实重复或漏写命名控制符。",
+      "reason": "原文只有一次 {object}。先写 {object} 开始筹划返回地表，后续用省略主语或普通代词，不得再插入角色变量。",
+      "reject_literals": [
+        "供{object}生活"
+      ]
+    },
+    "R0063471_a7b04361ae": {
+      "source_sha256": "a7b04361aefd09defd38e2848536ef43feb49c298522a45d852e3d10f0260497",
+      "evidence": "第 63471 条原文与整轮保护符校验比对，证实重复或漏写命名控制符。",
+      "reason": "原文只有一次 {object}。可直接写各处都认识 {object}，却都投来鄙夷的目光。",
+      "reject_literals": [
+        "瞧不起{object}"
+      ]
+    },
+    "R0063859_3598c122e9": {
+      "source_sha256": "3598c122e9a5bfe1d3efb1f447692258dbd7db7b35504720e41e6493241d6589",
+      "evidence": "第 63859 条原文与整轮保护符校验比对，证实重复或漏写命名控制符。",
+      "reason": "该连接片段只有一次 {subject_pronoun_possessive_lc}，原有开头空格要保留。用一次所有格写没有动情，后半写这番拒绝仍让人难堪。",
+      "reject_literals": [
+        "令{subject_pronoun_possessive_lc}颜面尽失"
+      ]
+    },
+    "R0063860_3598c122e9": {
+      "source_sha256": "3598c122e9a5bfe1d3efb1f447692258dbd7db7b35504720e41e6493241d6589",
+      "evidence": "第 63860 条原文与整轮保护符校验比对，证实重复或漏写命名控制符。",
+      "reason": "同前一条的独立分支，原有开头空格要保留。只在写心意时使用一次 {subject_pronoun_possessive_lc}，后半写这番拒绝仍让人难堪。",
+      "reject_literals": [
+        "令{subject_pronoun_possessive_lc}颜面尽失"
+      ]
+    },
+    "R0064077_0c60409005": {
+      "source_sha256": "0c60409005aa2034b819acdc9298fbe0287822f2e84722537ff93b3a920439c3",
+      "evidence": "第 64077 条原文与整轮保护符校验比对，证实重复或漏写命名控制符。",
+      "reason": "三处变量必须分别保留，第 1 处修饰死亡，第 2 处修饰返回这些海岸/归来，第 3 处修饰念头；后两处变量原样各出现一次。",
+      "reject_literals": [
+        "重返这片土地后"
+      ]
+    },
+    "R0064140_081ec50aa5": {
+      "source_sha256": "081ec50aa587689c2f9ee07c814886af90de42b50ece4a3a8b5ffce1b5b704a1",
+      "evidence": "第 64140 条原文与整轮保护符校验比对，证实重复或漏写命名控制符。",
+      "reason": "英文 kill and eat 共享同一宾语。可写 {subject} 杀死并吃掉了 {object}。两变量各出现一次。",
+      "reject_literals": [
+        "又把{object}吃了"
+      ]
+    },
+    "R0064825_eb2ef7cd94": {
+      "source_sha256": "eb2ef7cd945b451ca605dca87f2745cd745920516f7126ee4c8bde5bcaca4d14",
+      "evidence": "第 64825 条原文与整轮保护符校验比对，证实重复或漏写命名控制符。",
+      "reason": "先写别人暗指 {subject_pronoun_subject_lc} 缺乏想象力引起恼怒；后写 {subject} 与艺术家一起追寻缪斯。两个变量各一次。",
+      "reject_literals": [
+        "听说有人说{subject_pronoun_subject_lc}"
+      ]
+    },
+    "R0064830_ff21ea3930": {
+      "source_sha256": "ff21ea3930aa66644b8c2340bb2f6909262031a185d56de2c15e0dae0ff58d41",
+      "evidence": "第 64830 条原文与整轮保护符校验比对，证实重复或漏写命名控制符。",
+      "reason": "第 1 处 {subject} 是等待表白的人，第 2 处 {subject_pronoun_possessive_lc} 修饰本人应作的表白。两处原始变量都须保留，后半情意由热转冷。",
+      "reject_literals": [
+        "自己却从未表白"
+      ]
+    },
+    "R0011149_54f6709330": {
+      "source_sha256": "54f67093308f2cd60e2e5fe9eba0570454a4fab34861eb2f21c46dee6622a1f1",
+      "evidence": "第 11149 条被拒绝的润色候选与原句、冻结术语或模板变量对应关系复查。",
+      "reason": "此处问的是《创世记》亚伯拉罕献祭以撒的经文。使用以撒，并给 Isaac 填写指称圣经人物的单条术语例外。",
+      "reject_literals": [
+        "艾萨克"
+      ]
+    },
+    "R0011156_bdb006fee2": {
+      "source_sha256": "bdb006fee283bb5eb51a965fe36087dbc5870d5c88bbdf8e74db16562567785f",
+      "evidence": "第 11156 条被拒绝的润色候选与原句、冻结术语或模板变量对应关系复查。",
+      "reason": "Theophilus 请人读的是《创世记》献祭以撒的经文。以撒与游戏中的艾萨克是不同所指；使用以撒并填单条 Isaac 语境例外。",
+      "reject_literals": [
+        "艾萨克"
+      ]
+    },
+    "R0011162_c4109a959d": {
+      "source_sha256": "c4109a959dd75101a4dd2267dbf4fbb25047229c5525a4c7f164524409530f85",
+      "evidence": "第 11162 条被拒绝的润色候选与原句、冻结术语或模板变量对应关系复查。",
+      "reason": "上下文明确是回忆所读经文，Sacrifice of Isaac 译为献以撒为祭，给 Isaac 填写圣经人物的单条例外。",
+      "reject_literals": [
+        "艾萨克"
+      ]
+    },
+    "R0011165_bdb006fee2": {
+      "source_sha256": "bdb006fee283bb5eb51a965fe36087dbc5870d5c88bbdf8e74db16562567785f",
+      "evidence": "第 11165 条被拒绝的润色候选与原句、冻结术语或模板变量对应关系复查。",
+      "reason": "Theophilus 请人读的是《创世记》献祭以撒的经文。以撒与游戏中的艾萨克是不同所指；使用以撒并填单条 Isaac 语境例外。",
+      "reject_literals": [
+        "艾萨克"
+      ]
+    },
+    "R0017007_f0a83696a1": {
+      "source_sha256": "f0a83696a182041c96cdd1ac7ab04cf8d0597df8dcaf74718c62bab0fa0bcbd2",
+      "evidence": "第 17007 条被拒绝的润色候选与原句、冻结术语或模板变量对应关系复查。",
+      "reason": "surface of a mirror 是镜面，故事讲的是恶魔经过镜面后方的漫长流放；如果术语匹配要求地表，填写单条 the surface 语境例外。",
+      "reject_literals": [
+        "镜子的地表"
+      ]
+    },
+    "R0036330_4afecf3344": {
+      "source_sha256": "4afecf33440e47cecb68758b7fb63b053e1537071365b287e0d7ab915a0d0802",
+      "evidence": "第 36330 条被拒绝的润色候选与原句、冻结术语或模板变量对应关系复查。",
+      "reason": "what is and is not 分别指哪些事物属于、哪些不属于 extraspecificatory，is not 是普通否定。保留两面含义及 Neath 的译名，并说明 is not 在此处的例外。",
+      "reject_literals": [
+        "非之境的异域之物"
+      ]
+    },
+    "R0039065_9e934bcf09": {
+      "source_sha256": "9e934bcf0972ec2e478329788553804845bdd82a9dac98b88b76fbda8cd7a00f",
+      "evidence": "第 39065 条被拒绝的润色候选与原句、冻结术语或模板变量对应关系复查。",
+      "reason": "your Rachel Landaus 用姓名作复数，泛指蕾切尔·兰道那样的富裕女士。重点是她们过去从不会把旧礼服改了再穿。",
+      "reject_literals": [
+        "你们蕾切尔·兰道一家"
+      ]
+    },
+    "R0059330_174745535f": {
+      "source_sha256": "174745535fb95748d57f19d6b6711b07ff4a8ae70be0702bb6f7e914af6461ae",
+      "evidence": "第 59330 条整轮审校复查发现结构、术语错配或词义。已与上下文及原始标记核对。",
+      "reason": "不要删除领属变量。可用“{subject}开始借酒消解{subject_pronoun_possessive_lc}忧愁。”",
+      "reject_literals": [
+        "淹没在酒瓶"
+      ]
+    },
+    "R0060463_db02dfc2d7": {
+      "source_sha256": "db02dfc2d7f11a7f6b421e6d936f712ed06c7eb2751ffb6721dd24bd014e0a9e",
+      "evidence": "第 60463 条被拒绝的润色候选与原句、冻结术语或模板变量对应关系复查。",
+      "reason": "turned … mind to it 意为开始认真着手于这件事。保留三处变量各一次，第 2 处词性为领属，第 3 处负责搬灯台。",
+      "reject_literals": [
+        "把心思转到{subject_pronoun_possessive_lc}上头"
+      ]
+    },
+    "R0062394_5514302413": {
+      "source_sha256": "5514302413575a4fbef6499eb1bbaa61e2eebd8da6df9edd3237f41a20552295",
+      "evidence": "第 62394 条被拒绝的润色候选与原句、冻结术语或模板变量对应关系复查。",
+      "reason": "honeyed 在地下界语境涉及蜂蜜或蜜梦，orgies 带纵欲含义，保持三个变量及色情语气。",
+      "reject_literals": [
+        "甜腻的狂欢"
+      ]
+    },
+    "R0062515_52006afe00": {
+      "source_sha256": "52006afe001540c7779279dae00c7ecce8ccf9e2759ed5fe1c6222df0ac309b7",
+      "evidence": "第 62515 条被拒绝的润色候选与原句、冻结术语或模板变量对应关系复查。",
+      "reason": "left {object} to {object_pronoun_possessive_lc} own devices 是任由某人自便，保留 {object} 为被撇下的人，领属变量修饰其自己的打算。",
+      "reject_literals": [
+        "事便留给"
+      ]
+    },
+    "R0063089_600acd3720": {
+      "source_sha256": "600acd3720e61b20b219e1b49cf2c5bdbb3a3dab1dae741375c2d13b0830defd",
+      "evidence": "第 63089 条整轮审校复查发现结构、术语错配或词义。已与上下文及原始标记核对。",
+      "reason": "这是接在动态主语后的半句，必须保留开头一个空格和唯一的 {object_pronoun_subject_lc}。采用两句分开主语：“ 一听旧情人竟又回来，吓得立刻逃离了伦敦。{object_pronoun_subject_lc}原本还庆幸甩掉了这人。”这一变量是庆幸的人。",
+      "reject_literals": [
+        "终于摆脱了{object_pronoun_subject_lc}"
+      ]
+    },
+    "R0064667_5514302413": {
+      "source_sha256": "5514302413575a4fbef6499eb1bbaa61e2eebd8da6df9edd3237f41a20552295",
+      "evidence": "第 64667 条被拒绝的润色候选与原句、冻结术语或模板变量对应关系复查。",
+      "reason": "seldom remained in … senses 意为清醒的时候很少。保留领属变量修饰神志，honeyed orgies 带地下界蜜梦和纵欲含义。",
+      "reject_literals": [
+        "保持在{subject_pronoun_possessive_lc}的理智之中"
+      ]
+    },
+    "R0001146_51172ac84c": {
+      "source_sha256": "51172ac84c4b7de9b4fdfc06bcb7112fe4146d935cd82f7e003e2062ecb4c020",
+      "evidence": "第 1146 条整轮审校复查发现结构、术语错配或词义。已与上下文及原始标记核对。",
+      "reason": "这是 Ink 场景命令片段。最终 translation 完全等于 _specsoff pose:Specsoff，所有字符原样。",
+      "reject_literals": [
+        "姿态"
+      ]
+    },
+    "R0001153_38c08b5f94": {
+      "source_sha256": "38c08b5f942b6f9055aa34113bf5bf8a2537ec84d17feb600d74cef6a82b7886",
+      "evidence": "第 1153 条整轮审校复查发现结构、术语错配或词义。已与上下文及原始标记核对。",
+      "reason": "这是 Ink 场景命令，最终 translation 完全等于 pose:Open。",
+      "reject_literals": [
+        "姿态"
+      ]
+    },
+    "R0023566_de53f91b45": {
+      "source_sha256": "de53f91b45a47744b3431a1e47a080c040e05910943cae38faa40a7d17361d4c",
+      "evidence": "第 23566 条整轮审校复查发现结构、术语错配或词义。已与上下文及原始标记核对。",
+      "reason": "相邻 23564—23565 称 festival 人头攒动并是社交成功，随后看见格里兹。vacated 在此指节庆现场仍未腾空，人群未散。",
+      "reject_literals": [
+        "被撤下"
+      ]
+    },
+    "R0024220_25372f795d": {
+      "source_sha256": "25372f795def3d1e5280d6486041fd26ed0c3374a4d3552901e023fad23f710f",
+      "evidence": "第 24220 条整轮审校复查发现结构、术语错配或词义。已与上下文及原始标记核对。",
+      "reason": "illustrate the pages 说给报刊版面配插画。pages 是普通纸页，若本条命中 Mr Pages 别名则明确登记 “pages” 的普通用法例外。",
+      "reject_literals": [
+        "佩吉斯会把"
+      ]
+    },
+    "R0027902_d8d610bc50": {
+      "source_sha256": "d8d610bc506af73f8dd1ad1ebf9cd2d3cd5da66385063d30da5c62a47387f151",
+      "evidence": "第 27902 条整轮审校复查发现结构、术语错配或词义。已与上下文及原始标记核对。",
+      "reason": "masters and servants 明说普通家庭两种身份及交往礼法，masters 意为主人。为 “masters” 填写与本句连续原文绑定的普通用法例外。",
+      "reject_literals": [
+        "主宰与仆人"
+      ]
+    },
+    "R0031219_bcfbf33802": {
+      "source_sha256": "bcfbf33802ef1b537030dc5cf3f737908b0340aeb03d203f2f77da26dbc2048a",
+      "evidence": "第 31219 条整轮审校复查发现结构、术语错配或词义。已与上下文及原始标记核对。",
+      "reason": "living on charity 指靠人接济维生。必须为 “charity” 登记普通名词用法例外，保留布莱顿和借住亲属客房。",
+      "reject_literals": [
+        "靠查丽蒂"
+      ]
+    },
+    "R0035345_49eea35737": {
+      "source_sha256": "49eea3573717fc2a996685a029d4bfbbd9e865f9800661c4cbe756d16a5875ee",
+      "evidence": "第 35345 条整轮审校复查发现结构、术语错配或词义。已与上下文及原始标记核对。",
+      "reason": "the nature of the job 指所做工作的性质。若本条匹配到 Job 的人名则为 “job” 登记有依据的普通名词例外。",
+      "reject_literals": [
+        "向约伯"
+      ]
+    },
+    "R0043483_e70a9f59bc": {
+      "source_sha256": "e70a9f59bce59ddc1c9e41278f824fe76f9c7074560a423fc31aa90ffd49de44",
+      "evidence": "第 43483 条整轮审校复查发现结构、术语错配或词义。已与上下文及原始标记核对。",
+      "reason": "原文是有宗教意味的感叹，与 Christ’s blood! 并列。可用“地狱里的上帝啊！”保留强调和神、地狱用语。",
+      "reject_literals": [
+        "老天爷啊"
+      ]
+    },
+    "R0046698_941d2d7b2c": {
+      "source_sha256": "941d2d7b2caa1c5cf5186f80a41c80661d99c21bc442612d61a062b98886b8b6",
+      "evidence": "第 46698 条整轮审校复查发现结构、术语错配或词义。已与上下文及原始标记核对。",
+      "reason": "普通否定谓语 he is not ready。必须为 “is not” 提供普通否定的术语例外，去掉非之境相关附加内容。保留第三者、结合和不确定语气。",
+      "reject_literals": [
+        "还不愿前往非之境"
+      ]
+    },
+    "R0062950_4a3400de91": {
+      "source_sha256": "4a3400de91c6dd812482605852c1cbe50ffe713d79eb1f847bb2387bf01e530a",
+      "evidence": "第 62950 条整轮审校复查发现结构、术语错配或词义。已与上下文及原始标记核对。",
+      "reason": "原文两个 {object} 及一个宾格变量。可译“{object}把{object_pronoun_object_lc}自己扮作仆人，好接近{object}。”保持重复指称。",
+      "reject_literals": [
+        "把自己装扮"
+      ]
+    },
+    "R0063205_1cd26a210e": {
+      "source_sha256": "1cd26a210ee8f6d8dd840216252108c078c4480ccaf141754d24acaf43cec2ff",
+      "evidence": "第 63205 条整轮审校复查发现结构、术语错配或词义。已与上下文及原始标记核对。",
+      "reason": "同一个宾语承担杀、吃两动作。可用“{object}杀死并吃掉了{subject}。”两个变量分别各一次。",
+      "reject_literals": [
+        "还把它吃了"
+      ]
+    },
+    "R0064727_9b8de4eafd": {
+      "source_sha256": "9b8de4eafd9a7aff415383e992a428ee276e4e8a9b86feff913267d9293b31e7",
+      "evidence": "第 64727 条整轮审校复查发现结构、术语错配或词义。已与上下文及原始标记核对。",
+      "reason": "保留开头空格、戴维房间以及三个变量。{subject}把{subject_pronoun_possessive_lc}心思放到此事上后，{subject_pronoun_subject_lc}搬来插满蜡烛的枝形烛台。",
+      "reject_literals": [
+        "打起{subject_pronoun_possessive_lc}的主意"
+      ]
+    }
+  }
+}

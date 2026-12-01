@@ -1,0 +1,341 @@
+{
+  "game_build": 20303873,
+  "installed_textures": 15,
+  "translated_image_records": 68,
+  "regions_in_test": 23,
+  "plan_sha256": "d2a04de50d67e39a91fea5d3139de11d0a8727f74fdb161fec7831870ed2daec",
+  "translation_sha256": "e7afe0c3559b0d12127a5f92339ca9cacf5febad3fb15d2935313b35e94f3418",
+  "image_manifest": "ImagePatch/approved-test-build/IMAGE_PATCH_MANIFEST.json",
+  "readback": {
+    "ink": 55368,
+    "line": 200,
+    "managed_ui": 11,
+    "serialized_ui": 650,
+    "table": 9865,
+    "texture_objects": 15,
+    "tmp_fallback_hook": true
+  },
+  "install": {
+    "installed": 55,
+    "changed": 55
+  },
+  "recheck": {
+    "installed": 55,
+    "changed": 0
+  },
+  "game_check": "pending_user_playtest",
+  "texture_scope": [
+    {
+      "image_id": "cc2337cad51e93960a066a51622534741bb211b3fd2b830eb3ea8f3e7e8d7b83",
+      "status": "installed",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/defaultlocalgroup_assets_all.bundle",
+          "serialized_file": "CAB-96b6057b6b9d51b64ed066da5173e05c",
+          "path_id": 5114560415333102288,
+          "texture_name": "codex elements"
+        }
+      ],
+      "installed_rgba_sha256": "1394b2cc000d753f7e277e7356708b6d707de316a1b8688c4e4c0706c213aa2d"
+    },
+    {
+      "image_id": "006a84a716914b644d2071c3ff5113ffe75c284ab42ceaec6da2ec7afbdaf7a3",
+      "status": "installed",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/duplicateassetisolation_assets_all.bundle",
+          "serialized_file": "CAB-1392c518b6aed7e06a9335a8810ac3e3",
+          "path_id": 7201208012487693626,
+          "texture_name": "season logos"
+        }
+      ],
+      "installed_rgba_sha256": "5581132e954abeae441a55459136dd639638f4e219de6c1671f4c8e9ebf60d4e"
+    },
+    {
+      "image_id": "008f4603ecf050cac23edd3966457084c612bd922d420a13863bc920ba769ca1",
+      "status": "installed",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/inventoryitemart_assets_all.bundle",
+          "serialized_file": "CAB-8e42105565ccad9c724bc9f5d7031aae",
+          "path_id": 6875137509312997194,
+          "texture_name": "ministrybadge"
+        }
+      ],
+      "installed_rgba_sha256": "580afd262066b67c905d864ebf0401504e621e797e77f45919f91da6faf5686b"
+    },
+    {
+      "image_id": "2deedfa1686352dac97f132e886e83e99c555f7b3e27aee1ef651060edf73413",
+      "status": "installed",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/locationdetailsprites_assets_all.bundle",
+          "serialized_file": "CAB-1bd6dafe39aed7e66c9b1756a0b24921",
+          "path_id": -5511186430008122486,
+          "texture_name": "panorama"
+        }
+      ],
+      "installed_rgba_sha256": "b6ea58dd1696cdd7a00ecb7a578347d9cad518b9d05c3d927fa88e8822ef7060"
+    },
+    {
+      "image_id": "decf71cf7322976281aff98657ece97ff37e8bd808aa5f19da2bb827536e6bb4",
+      "status": "original_pending_visual_repair",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/locationdetailsprites_assets_all.bundle",
+          "serialized_file": "CAB-1bd6dafe39aed7e66c9b1756a0b24921",
+          "path_id": -382925505610934930,
+          "texture_name": "market"
+        }
+      ],
+      "installed_rgba_sha256": null
+    },
+    {
+      "image_id": "7278768c7b4ecd41282c4dd18e748a72063a39376dfaa2861a650d80528eaf97",
+      "status": "installed",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/locationdetailsprites_assets_all.bundle",
+          "serialized_file": "CAB-1bd6dafe39aed7e66c9b1756a0b24921",
+          "path_id": -370787506005227279,
+          "texture_name": "ratcatcher"
+        }
+      ],
+      "installed_rgba_sha256": "0beab946156580c06de365cfc1a020539eac86ce8ba5fa827acb6a881f6be042"
+    },
+    {
+      "image_id": "350305ac9c434151830c7390ffd80a99e58b09c075f89961557780af60ef6050",
+      "status": "installed",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/scenes-panoramaart_assets_all.bundle",
+          "serialized_file": "CAB-b5625e5a64a044dbe35f55ff24821353",
+          "path_id": -232153639343431738,
+          "texture_name": "panorama base short"
+        }
+      ],
+      "installed_rgba_sha256": "61ad25f1e7a7603f47e7895a7fae9f50d7201d9ef14170ec2ea3cf6af590089f"
+    },
+    {
+      "image_id": "e319827c02c5a3504b9b1e04d20e59dc75476f8fbebe0b952411672474706071",
+      "status": "original_pending_visual_repair",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_attichubmap.bundle",
+          "serialized_file": "CAB-f8b814e1e21fd52a35ab63c776e85274.sharedAssets",
+          "path_id": 76,
+          "texture_name": "icon locations2"
+        }
+      ],
+      "installed_rgba_sha256": null
+    },
+    {
+      "image_id": "3d02ca468b09e74c7b24b320d6e12871eee1472629d5f93eb7289a5c0797182e",
+      "status": "original_pending_visual_repair",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_attichubmap.bundle",
+          "serialized_file": "CAB-f8b814e1e21fd52a35ab63c776e85274.sharedAssets",
+          "path_id": 79,
+          "texture_name": "icon locations"
+        }
+      ],
+      "installed_rgba_sha256": null
+    },
+    {
+      "image_id": "fd23202b4b3606b9b83143a639f2667b83584c74e10dd437371d023108d5889c",
+      "status": "installed",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_atticwindow.bundle",
+          "serialized_file": "CAB-7146d29b2f9d440f323ffcfd07e35026.sharedAssets",
+          "path_id": 53,
+          "texture_name": "attic window base"
+        }
+      ],
+      "installed_rgba_sha256": "16045b41d85a7662f1423e1b06b0e6bc7a6b8c744d74ddf5cbf7c097b5af24b0"
+    },
+    {
+      "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+      "status": "original_pending_visual_repair",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_charactercreationsummaryscreen.bundle",
+          "serialized_file": "CAB-d5bdb53c0169c495f1d9167a2f086421.sharedAssets",
+          "path_id": 52,
+          "texture_name": "summary screen"
+        }
+      ],
+      "installed_rgba_sha256": null
+    },
+    {
+      "image_id": "607be59b47c78d125c01da4568f60eaee420eef47c79e5083f4816a8f8365d62",
+      "status": "installed",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_cityscape.bundle",
+          "serialized_file": "CAB-8db0654e1af71ffa703a3196b10cb33f.sharedAssets",
+          "path_id": 62,
+          "texture_name": "panorama base short layered"
+        }
+      ],
+      "installed_rgba_sha256": "d2c751dc6929cb845aaa5344fe810c27b6c7f52c61b35a00306a8c4699102a26"
+    },
+    {
+      "image_id": "b343362be21de9dfc47033df410dd6e3bf8c6f566600c229baae54776b70d2db",
+      "status": "original_pending_visual_repair",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_fallflashback.bundle",
+          "serialized_file": "CAB-b932c34d8ca7ff03c4ab32c6fcfbb7f5.sharedAssets",
+          "path_id": 54,
+          "texture_name": "Fall sheet"
+        }
+      ],
+      "installed_rgba_sha256": null
+    },
+    {
+      "image_id": "4446fcc05765d1a2c0bc3a536dbfb206637f668cdbccde0d027a9e19f983685b",
+      "status": "installed",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_ferret.bundle",
+          "serialized_file": "CAB-118760ddd8a641e639b5b11fc0c87282.sharedAssets",
+          "path_id": 49,
+          "texture_name": "rat catcher sign"
+        }
+      ],
+      "installed_rgba_sha256": "d1850fccc8cda63f5abdfe5e6f92ea9fd9378428c970e314cc1c692ddaa8b713"
+    },
+    {
+      "image_id": "de9cc5ad5013c241432b2ea49edebe83f1bb5d3579a22b0397ccf4bce2d4292c",
+      "status": "installed",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_ferret.bundle",
+          "serialized_file": "CAB-118760ddd8a641e639b5b11fc0c87282.sharedAssets",
+          "path_id": 51,
+          "texture_name": "rat catcher base"
+        }
+      ],
+      "installed_rgba_sha256": "8a073f71e7c46fcd97658bb044284449743cd5ade2b35e0fa380595caf437fc5"
+    },
+    {
+      "image_id": "3b02f44aba15ec1fd44ee6ccd04cbbba6de60bfb6a6a5c47cf79f1244882f7f8",
+      "status": "installed",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_ferret.bundle",
+          "serialized_file": "CAB-118760ddd8a641e639b5b11fc0c87282.sharedAssets",
+          "path_id": 52,
+          "texture_name": "rat catcher midground"
+        }
+      ],
+      "installed_rgba_sha256": "9c03f9a6d7c5b9c8018daf5554ac2a4d1f60a13f05e7bb6229675af4e6458f21"
+    },
+    {
+      "image_id": "87e3d5cc1c360d8a262a1568250bd1936d6e45abf921efca874a00f422181a9f",
+      "status": "original_pending_visual_repair",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_market.bundle",
+          "serialized_file": "CAB-4407b2b4c7c8becc17da091b756e7d57.sharedAssets",
+          "path_id": 44,
+          "texture_name": "market base"
+        }
+      ],
+      "installed_rgba_sha256": null
+    },
+    {
+      "image_id": "5768b515da3e95169f6fd56009d7f3dac324f073edce78a39f5289e19433a08c",
+      "status": "original_pending_visual_repair",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_nameandtitleselection.bundle",
+          "serialized_file": "CAB-790f18c0efe69afb94c0dbd8b4bfe33d.sharedAssets",
+          "path_id": 75,
+          "texture_name": "name"
+        }
+      ],
+      "installed_rgba_sha256": null
+    },
+    {
+      "image_id": "bc4b9113d24711774ad34d7616e396e0d70183c3c0509a680eb606089d611fb9",
+      "status": "installed",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_title.bundle",
+          "serialized_file": "CAB-2ee4bd3922cae124ad2d5d73f27eea46.sharedAssets",
+          "path_id": 107,
+          "texture_name": "title-logo"
+        }
+      ],
+      "installed_rgba_sha256": "1227d1bac5f15e8d49edfa8a19845d4b0fc94cbb028b9e37597e5ad67cdd9f30"
+    },
+    {
+      "image_id": "d498a5d6036b88113fdbaaa9492bc8e6136c0f5c1d9c5768f2ec2eccc087aa7b",
+      "status": "installed",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_title.bundle",
+          "serialized_file": "CAB-2ee4bd3922cae124ad2d5d73f27eea46.sharedAssets",
+          "path_id": 111,
+          "texture_name": "dummy text"
+        }
+      ],
+      "installed_rgba_sha256": "b9a2e3823dc1c1fc5d628cac94a0a2a5159fe0af5cf2ba47f1366b4061867991"
+    },
+    {
+      "image_id": "ab9e38e4d15834968676ca4bd6d6214ac9a9c0dcdbe3592287c39fcb0100b2d0",
+      "status": "original_pending_visual_repair",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/storycraftingart_assets_all.bundle",
+          "serialized_file": "CAB-390305bd425ffa3be60244015731dc28",
+          "path_id": -6663620589248480538,
+          "texture_name": "locationtokens"
+        }
+      ],
+      "installed_rgba_sha256": null
+    },
+    {
+      "image_id": "744a3d9d60cd6dd3fe4c191e16b33094875be30559029be25da3a32bdc26387c",
+      "status": "original_pending_visual_repair",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/storycraftingart_assets_all.bundle",
+          "serialized_file": "CAB-390305bd425ffa3be60244015731dc28",
+          "path_id": 2216504038313701952,
+          "texture_name": "charactertokens2"
+        }
+      ],
+      "installed_rgba_sha256": null
+    },
+    {
+      "image_id": "4e4c3a4000804137fa4106b82a4841f5c5fe918828a55a70d1df493e78560467",
+      "status": "installed",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/uiart_assets_all.bundle",
+          "serialized_file": "CAB-96193ed86840387d5b4b1536a8eb9e25",
+          "path_id": -7417842773578253629,
+          "texture_name": "wardrobe elements"
+        }
+      ],
+      "installed_rgba_sha256": "5f6f9c80290729c7b15efd17f4552d610db61ef21e113cf046ea05805e23b620"
+    },
+    {
+      "image_id": "c565baa73e4f4ff9a8ee637e618f6430d01628a9d4fd49494494e32c05da328f",
+      "status": "installed",
+      "sources": [
+        {
+          "asset": "StreamingAssets/aa/StandaloneWindows64/uiart_assets_all.bundle",
+          "serialized_file": "CAB-96193ed86840387d5b4b1536a8eb9e25",
+          "path_id": 8551743712274872550,
+          "texture_name": "storycrafting elements"
+        }
+      ],
+      "installed_rgba_sha256": "09e30f8260d6100c427bd92289d17337bf8854dc67b19389bc6a1a28ead249c3"
+    }
+  ]
+}

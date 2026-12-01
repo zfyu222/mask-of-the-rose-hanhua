@@ -1,0 +1,3616 @@
+{
+  "schema": 2,
+  "csv_sha256": "909c5f8e4bc725659053e1523633719a8f61a4203d3ec1f31b12244d3d14f714",
+  "records": 68,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "9f37b1cf3dd11d47f60549c7e582ea2cd0a0625322142461f8178995142b12f1",
+      "region_id": "confirmed-9f37b1cf3dd11d47-0",
+      "box": [
+        286.72,
+        276.48,
+        481.28,
+        364.032
+      ],
+      "sources": [
+        {
+          "path": "00058_Default_Sprites.png",
+          "file_sha256": "a4ca16d319154a02ac8b8b13e06ba3f17fd8d5c284571e0ff8a9baa36be38982",
+          "image_id": "9f37b1cf3dd11d47f60549c7e582ea2cd0a0625322142461f8178995142b12f1",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "resources.assets",
+            "serialized_file": "resources.assets",
+            "path_id": 79,
+            "texture_name": "Default Sprites"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\16.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "2b8b3c8d4f8583de56b11c8d3d7cceb81c9864c2aa995a32265fe14e4b1391c2",
+      "region_id": "confirmed-2b8b3c8d4f8583de-0",
+      "box": [
+        0.0,
+        0.0,
+        512.0,
+        384.0
+      ],
+      "sources": [
+        {
+          "path": "00064_DropCap_Numbers.png",
+          "file_sha256": "5a6a4aff441a9ff87f2754b4e5d330a49ef93a96220a26d8b6186d6898f551ba",
+          "image_id": "2b8b3c8d4f8583de56b11c8d3d7cceb81c9864c2aa995a32265fe14e4b1391c2",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "resources.assets",
+            "serialized_file": "resources.assets",
+            "path_id": 93,
+            "texture_name": "DropCap Numbers"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\10.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 1,
+      "image_id": "c133947c8e66a94cd30be36d9303af7ffab30f8e32d0b7f9563ed871d11091f8",
+      "region_id": "confirmed-c133947c8e66a94c-0",
+      "box": [
+        96.256,
+        907.264,
+        269.312,
+        1011.712
+      ],
+      "sources": [
+        {
+          "path": "00065_Unity_Atlas.png",
+          "file_sha256": "1339661547ccd3f0222160580029fea1c9c199ef7f1f1c3ba0ddb4bedc88728c",
+          "image_id": "c133947c8e66a94cd30be36d9303af7ffab30f8e32d0b7f9563ed871d11091f8",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "resources.assets",
+            "serialized_file": "resources.assets",
+            "path_id": 103,
+            "texture_name": "Unity Atlas"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\43.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "bdb65d1bffc46a0682a2fdf67aa4c407e227c9caa04c45ee887c2b32dd11e15b",
+      "region_id": "confirmed-bdb65d1bffc46a06-0",
+      "box": [
+        92.903,
+        228.072,
+        158.392,
+        295.152
+      ],
+      "sources": [
+        {
+          "path": "00067_past_select_dummies_1.png",
+          "file_sha256": "7a5a657ba3b800f5275ed093dc89cca4b4e615b1fc67bfec72902416f59bb508",
+          "image_id": "bdb65d1bffc46a0682a2fdf67aa4c407e227c9caa04c45ee887c2b32dd11e15b",
+          "width": 1523,
+          "height": 1677,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/backstories_assets_all.bundle",
+            "serialized_file": "CAB-7cce47e86726fc3d48500a53887c2aca",
+            "path_id": 7626266259366025925,
+            "texture_name": "past select dummies 1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\34.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "848d27387ff88b3803be8045bd3823553feb6acde1e944b651d9579b571dd802",
+      "region_id": "confirmed-848d27387ff88b38-0",
+      "box": [
+        201.216,
+        435.2,
+        225.28,
+        483.84
+      ],
+      "sources": [
+        {
+          "path": "00241_HUD_elements.png",
+          "file_sha256": "e0d1c75991aabfb0295f62966c118426b7a12bd4c21de2df1e4ff3e15d022f35",
+          "image_id": "848d27387ff88b3803be8045bd3823553feb6acde1e944b651d9579b571dd802",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/defaultlocalgroup_assets_all.bundle",
+            "serialized_file": "CAB-96b6057b6b9d51b64ed066da5173e05c",
+            "path_id": -8008685206909246297,
+            "texture_name": "HUD elements"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\3.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "650452e8fbe4d0560bd9cfcec8790de36cc2b16477bafbacc755315c3cea8548",
+      "region_id": "confirmed-650452e8fbe4d056-0",
+      "box": [
+        0.0,
+        76.57,
+        1750.0,
+        333.684
+      ],
+      "sources": [
+        {
+          "path": "00258_MadeWithUnity.png",
+          "file_sha256": "57c06eb66721651274bfa1b74c428ac942721469cb67edca9d797fadf1564783",
+          "image_id": "650452e8fbe4d0560bd9cfcec8790de36cc2b16477bafbacc755315c3cea8548",
+          "width": 1750,
+          "height": 403,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/defaultlocalgroup_assets_all.bundle",
+            "serialized_file": "CAB-96b6057b6b9d51b64ed066da5173e05c",
+            "path_id": 4337083654895827696,
+            "texture_name": "MadeWithUnity"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\32.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "cc2337cad51e93960a066a51622534741bb211b3fd2b830eb3ea8f3e7e8d7b83",
+      "region_id": "confirmed-cc2337cad51e9396-0",
+      "box": [
+        38.912,
+        335.872,
+        305.152,
+        421.888
+      ],
+      "sources": [
+        {
+          "path": "00259_codex_elements.png",
+          "file_sha256": "df6ae89eb944446c81fea249c8b53385c2a8c08d75b8880086867e556ac03f81",
+          "image_id": "cc2337cad51e93960a066a51622534741bb211b3fd2b830eb3ea8f3e7e8d7b83",
+          "width": 1024,
+          "height": 2048,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/defaultlocalgroup_assets_all.bundle",
+            "serialized_file": "CAB-96b6057b6b9d51b64ed066da5173e05c",
+            "path_id": 5114560415333102288,
+            "texture_name": "codex elements"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\44.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "0d183a42c3552bf7303a3b8ab0ace2431cc1f87c16e49773dcaf15f73a195a6e",
+      "region_id": "confirmed-0d183a42c3552bf7-0",
+      "box": [
+        115.2,
+        0.0,
+        526.72,
+        53.46
+      ],
+      "sources": [
+        {
+          "path": "00264_WrittenInInkPSD.png",
+          "file_sha256": "340ee064aa255b66302800109010d1a644a60a7af45f9d699c86c572d9bb3e9b",
+          "image_id": "0d183a42c3552bf7303a3b8ab0ace2431cc1f87c16e49773dcaf15f73a195a6e",
+          "width": 640,
+          "height": 324,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/defaultlocalgroup_assets_all.bundle",
+            "serialized_file": "CAB-96b6057b6b9d51b64ed066da5173e05c",
+            "path_id": 6938830580410578932,
+            "texture_name": "WrittenInInkPSD"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "按原图实际可见的字形核对并标记对应区域。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\45269a6fdb00129ab58e24faa1b04ba554049a78d48274f0a13be223539587eb\\11.png",
+        "package_hash": "9d88ab77260687c612739fa4fac02cb41bd326b0e78cf78a11f94ccd0310d041"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "0d183a42c3552bf7303a3b8ab0ace2431cc1f87c16e49773dcaf15f73a195a6e",
+      "region_id": "confirmed-0d183a42c3552bf7-1",
+      "box": [
+        77.44,
+        116.964,
+        551.68,
+        323.676
+      ],
+      "sources": [
+        {
+          "path": "00264_WrittenInInkPSD.png",
+          "file_sha256": "340ee064aa255b66302800109010d1a644a60a7af45f9d699c86c572d9bb3e9b",
+          "image_id": "0d183a42c3552bf7303a3b8ab0ace2431cc1f87c16e49773dcaf15f73a195a6e",
+          "width": 640,
+          "height": 324,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/defaultlocalgroup_assets_all.bundle",
+            "serialized_file": "CAB-96b6057b6b9d51b64ed066da5173e05c",
+            "path_id": 6938830580410578932,
+            "texture_name": "WrittenInInkPSD"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "按原图实际可见的字形核对并标记对应区域。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\45269a6fdb00129ab58e24faa1b04ba554049a78d48274f0a13be223539587eb\\11.png",
+        "package_hash": "9d88ab77260687c612739fa4fac02cb41bd326b0e78cf78a11f94ccd0310d041"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "c45d424bb6091c14ef71d9caf47d37cb4cebfe5511512e0cc9f5884730a9dc52",
+      "region_id": "confirmed-c45d424bb6091c14-0",
+      "box": [
+        239.591,
+        357.903,
+        367.436,
+        457.254
+      ],
+      "sources": [
+        {
+          "path": "00299_prisonJacket_dummy_.png",
+          "file_sha256": "d852f03243315e8a432a330751b405b9484ca5263f37fe92eb0d40b468c15dfc",
+          "image_id": "c45d424bb6091c14ef71d9caf47d37cb4cebfe5511512e0cc9f5884730a9dc52",
+          "width": 947,
+          "height": 1197,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/dummyitemart_assets_prisonjacket(dummy).bundle",
+            "serialized_file": "CAB-91573f9820e83a547d38ec2a905812ed",
+            "path_id": 5943477091008253711,
+            "texture_name": "prisonJacket (dummy)"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\39.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "01f22c1a18db2ce130b3edbf83906ee86b20846ce8eeb395bb1746f8bad6cef9",
+      "region_id": "confirmed-01f22c1a18db2ce1-0",
+      "box": [
+        247.167,
+        371.07,
+        362.701,
+        453.663
+      ],
+      "sources": [
+        {
+          "path": "00300_prisonJacket.png",
+          "file_sha256": "00002630fd071cc2a93cfabaa0edc471287369acf701132ceaffada01ce32608",
+          "image_id": "01f22c1a18db2ce130b3edbf83906ee86b20846ce8eeb395bb1746f8bad6cef9",
+          "width": 947,
+          "height": 1197,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/dummyitemart_assets_prisonjacket.bundle",
+            "serialized_file": "CAB-3240e555480c05c058afe8e7e6d73f50",
+            "path_id": -8965654726715300703,
+            "texture_name": "prisonJacket"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "按原图实际可见的字形核对并标记对应区域。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\45269a6fdb00129ab58e24faa1b04ba554049a78d48274f0a13be223539587eb\\4.png",
+        "package_hash": "9d88ab77260687c612739fa4fac02cb41bd326b0e78cf78a11f94ccd0310d041"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "006a84a716914b644d2071c3ff5113ffe75c284ab42ceaec6da2ec7afbdaf7a3",
+      "region_id": "confirmed-006a84a716914b64-0",
+      "box": [
+        61.44,
+        18.944,
+        445.44,
+        192.0
+      ],
+      "sources": [
+        {
+          "path": "00318_season_logos.png",
+          "file_sha256": "d969b5af66da1620c004aa4bce4810c15b4506807532134cc1a016b30980bb5c",
+          "image_id": "006a84a716914b644d2071c3ff5113ffe75c284ab42ceaec6da2ec7afbdaf7a3",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/duplicateassetisolation_assets_all.bundle",
+            "serialized_file": "CAB-1392c518b6aed7e06a9335a8810ac3e3",
+            "path_id": 7201208012487693626,
+            "texture_name": "season logos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "按原图实际可见的字形核对并标记对应区域。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\45269a6fdb00129ab58e24faa1b04ba554049a78d48274f0a13be223539587eb\\1.png",
+        "package_hash": "9d88ab77260687c612739fa4fac02cb41bd326b0e78cf78a11f94ccd0310d041"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "006a84a716914b644d2071c3ff5113ffe75c284ab42ceaec6da2ec7afbdaf7a3",
+      "region_id": "confirmed-006a84a716914b64-1",
+      "box": [
+        71.68,
+        218.112,
+        396.8,
+        304.128
+      ],
+      "sources": [
+        {
+          "path": "00318_season_logos.png",
+          "file_sha256": "d969b5af66da1620c004aa4bce4810c15b4506807532134cc1a016b30980bb5c",
+          "image_id": "006a84a716914b644d2071c3ff5113ffe75c284ab42ceaec6da2ec7afbdaf7a3",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/duplicateassetisolation_assets_all.bundle",
+            "serialized_file": "CAB-1392c518b6aed7e06a9335a8810ac3e3",
+            "path_id": 7201208012487693626,
+            "texture_name": "season logos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "按原图实际可见的字形核对并标记对应区域。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\45269a6fdb00129ab58e24faa1b04ba554049a78d48274f0a13be223539587eb\\1.png",
+        "package_hash": "9d88ab77260687c612739fa4fac02cb41bd326b0e78cf78a11f94ccd0310d041"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "006a84a716914b644d2071c3ff5113ffe75c284ab42ceaec6da2ec7afbdaf7a3",
+      "region_id": "confirmed-006a84a716914b64-2",
+      "box": [
+        108.544,
+        347.136,
+        375.808,
+        457.728
+      ],
+      "sources": [
+        {
+          "path": "00318_season_logos.png",
+          "file_sha256": "d969b5af66da1620c004aa4bce4810c15b4506807532134cc1a016b30980bb5c",
+          "image_id": "006a84a716914b644d2071c3ff5113ffe75c284ab42ceaec6da2ec7afbdaf7a3",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/duplicateassetisolation_assets_all.bundle",
+            "serialized_file": "CAB-1392c518b6aed7e06a9335a8810ac3e3",
+            "path_id": 7201208012487693626,
+            "texture_name": "season logos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "按原图实际可见的字形核对并标记对应区域。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\45269a6fdb00129ab58e24faa1b04ba554049a78d48274f0a13be223539587eb\\1.png",
+        "package_hash": "9d88ab77260687c612739fa4fac02cb41bd326b0e78cf78a11f94ccd0310d041"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "86af27f7f089e56b031cfef8d100ca6bea0347ab74ba3392083c06225175ae38",
+      "region_id": "confirmed-86af27f7f089e56b-0",
+      "box": [
+        99.05,
+        96.25,
+        141.4,
+        129.15
+      ],
+      "sources": [
+        {
+          "path": "00340_prisonJacket.png",
+          "file_sha256": "0b254aed5b9a79f71615387dad3a64f4a13195a350d6c7c337dd88759796437e",
+          "image_id": "86af27f7f089e56b031cfef8d100ca6bea0347ab74ba3392083c06225175ae38",
+          "width": 350,
+          "height": 350,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/inventoryitemart_assets_all.bundle",
+            "serialized_file": "CAB-8e42105565ccad9c724bc9f5d7031aae",
+            "path_id": 6520843362071228543,
+            "texture_name": "prisonJacket"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\5.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "008f4603ecf050cac23edd3966457084c612bd922d420a13863bc920ba769ca1",
+      "region_id": "confirmed-008f4603ecf050ca-0",
+      "box": [
+        106.75,
+        110.6,
+        253.05,
+        254.45
+      ],
+      "sources": [
+        {
+          "path": "00341_ministrybadge.png",
+          "file_sha256": "b917ef2f45b4a4397a8fb543b7650006d148051e25c1843dd09bb1773330a070",
+          "image_id": "008f4603ecf050cac23edd3966457084c612bd922d420a13863bc920ba769ca1",
+          "width": 350,
+          "height": 350,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/inventoryitemart_assets_all.bundle",
+            "serialized_file": "CAB-8e42105565ccad9c724bc9f5d7031aae",
+            "path_id": 6875137509312997194,
+            "texture_name": "ministrybadge"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "按原图实际可见的字形核对并标记对应区域。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\45269a6fdb00129ab58e24faa1b04ba554049a78d48274f0a13be223539587eb\\3.png",
+        "package_hash": "9d88ab77260687c612739fa4fac02cb41bd326b0e78cf78a11f94ccd0310d041"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "2deedfa1686352dac97f132e886e83e99c555f7b3e27aee1ef651060edf73413",
+      "region_id": "confirmed-2deedfa1686352da-0",
+      "box": [
+        306.125,
+        384.93,
+        464.225,
+        410.41
+      ],
+      "sources": [
+        {
+          "path": "00369_panorama.png",
+          "file_sha256": "1ed1a66ea07f7d4ef210a083ff16e1124da3c5a3cae79580480c1ee6b9e4a2c1",
+          "image_id": "2deedfa1686352dac97f132e886e83e99c555f7b3e27aee1ef651060edf73413",
+          "width": 775,
+          "height": 455,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/locationdetailsprites_assets_all.bundle",
+            "serialized_file": "CAB-1bd6dafe39aed7e66c9b1756a0b24921",
+            "path_id": -5511186430008122486,
+            "texture_name": "panorama"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\12.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "decf71cf7322976281aff98657ece97ff37e8bd808aa5f19da2bb827536e6bb4",
+      "region_id": "confirmed-decf71cf73229762-0",
+      "box": [
+        86.025,
+        41.86,
+        238.7,
+        74.62
+      ],
+      "sources": [
+        {
+          "path": "00376_market.png",
+          "file_sha256": "3e080eab8a98f493f4ce3f6e82935b28404ae98fad6f4d4737afdf2585da0439",
+          "image_id": "decf71cf7322976281aff98657ece97ff37e8bd808aa5f19da2bb827536e6bb4",
+          "width": 775,
+          "height": 455,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/locationdetailsprites_assets_all.bundle",
+            "serialized_file": "CAB-1bd6dafe39aed7e66c9b1756a0b24921",
+            "path_id": -382925505610934930,
+            "texture_name": "market"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\8.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "decf71cf7322976281aff98657ece97ff37e8bd808aa5f19da2bb827536e6bb4",
+      "region_id": "confirmed-decf71cf73229762-1",
+      "box": [
+        33.325,
+        51.87,
+        268.15,
+        93.73
+      ],
+      "sources": [
+        {
+          "path": "00376_market.png",
+          "file_sha256": "3e080eab8a98f493f4ce3f6e82935b28404ae98fad6f4d4737afdf2585da0439",
+          "image_id": "decf71cf7322976281aff98657ece97ff37e8bd808aa5f19da2bb827536e6bb4",
+          "width": 775,
+          "height": 455,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/locationdetailsprites_assets_all.bundle",
+            "serialized_file": "CAB-1bd6dafe39aed7e66c9b1756a0b24921",
+            "path_id": -382925505610934930,
+            "texture_name": "market"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\8.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "decf71cf7322976281aff98657ece97ff37e8bd808aa5f19da2bb827536e6bb4",
+      "region_id": "confirmed-decf71cf73229762-2",
+      "box": [
+        55.8,
+        75.075,
+        259.625,
+        110.11
+      ],
+      "sources": [
+        {
+          "path": "00376_market.png",
+          "file_sha256": "3e080eab8a98f493f4ce3f6e82935b28404ae98fad6f4d4737afdf2585da0439",
+          "image_id": "decf71cf7322976281aff98657ece97ff37e8bd808aa5f19da2bb827536e6bb4",
+          "width": 775,
+          "height": 455,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/locationdetailsprites_assets_all.bundle",
+            "serialized_file": "CAB-1bd6dafe39aed7e66c9b1756a0b24921",
+            "path_id": -382925505610934930,
+            "texture_name": "market"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\8.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "decf71cf7322976281aff98657ece97ff37e8bd808aa5f19da2bb827536e6bb4",
+      "region_id": "confirmed-decf71cf73229762-3",
+      "box": [
+        284.425,
+        52.325,
+        466.55,
+        93.73
+      ],
+      "sources": [
+        {
+          "path": "00376_market.png",
+          "file_sha256": "3e080eab8a98f493f4ce3f6e82935b28404ae98fad6f4d4737afdf2585da0439",
+          "image_id": "decf71cf7322976281aff98657ece97ff37e8bd808aa5f19da2bb827536e6bb4",
+          "width": 775,
+          "height": 455,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/locationdetailsprites_assets_all.bundle",
+            "serialized_file": "CAB-1bd6dafe39aed7e66c9b1756a0b24921",
+            "path_id": -382925505610934930,
+            "texture_name": "market"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\8.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "decf71cf7322976281aff98657ece97ff37e8bd808aa5f19da2bb827536e6bb4",
+      "region_id": "confirmed-decf71cf73229762-4",
+      "box": [
+        302.25,
+        75.075,
+        458.8,
+        111.02
+      ],
+      "sources": [
+        {
+          "path": "00376_market.png",
+          "file_sha256": "3e080eab8a98f493f4ce3f6e82935b28404ae98fad6f4d4737afdf2585da0439",
+          "image_id": "decf71cf7322976281aff98657ece97ff37e8bd808aa5f19da2bb827536e6bb4",
+          "width": 775,
+          "height": 455,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/locationdetailsprites_assets_all.bundle",
+            "serialized_file": "CAB-1bd6dafe39aed7e66c9b1756a0b24921",
+            "path_id": -382925505610934930,
+            "texture_name": "market"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\8.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "decf71cf7322976281aff98657ece97ff37e8bd808aa5f19da2bb827536e6bb4",
+      "region_id": "confirmed-decf71cf73229762-5",
+      "box": [
+        684.325,
+        286.65,
+        730.05,
+        340.795
+      ],
+      "sources": [
+        {
+          "path": "00376_market.png",
+          "file_sha256": "3e080eab8a98f493f4ce3f6e82935b28404ae98fad6f4d4737afdf2585da0439",
+          "image_id": "decf71cf7322976281aff98657ece97ff37e8bd808aa5f19da2bb827536e6bb4",
+          "width": 775,
+          "height": 455,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/locationdetailsprites_assets_all.bundle",
+            "serialized_file": "CAB-1bd6dafe39aed7e66c9b1756a0b24921",
+            "path_id": -382925505610934930,
+            "texture_name": "market"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\8.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "7278768c7b4ecd41282c4dd18e748a72063a39376dfaa2861a650d80528eaf97",
+      "region_id": "confirmed-7278768c7b4ecd41-0",
+      "box": [
+        361.15,
+        251.615,
+        552.575,
+        273.91
+      ],
+      "sources": [
+        {
+          "path": "00377_ratcatcher.png",
+          "file_sha256": "39b248002c4a6115ca0b079658a94f60b67779675d552e1e2f8f4e3631caf215",
+          "image_id": "7278768c7b4ecd41282c4dd18e748a72063a39376dfaa2861a650d80528eaf97",
+          "width": 775,
+          "height": 455,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/locationdetailsprites_assets_all.bundle",
+            "serialized_file": "CAB-1bd6dafe39aed7e66c9b1756a0b24921",
+            "path_id": -370787506005227279,
+            "texture_name": "ratcatcher"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\45.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "7278768c7b4ecd41282c4dd18e748a72063a39376dfaa2861a650d80528eaf97",
+      "region_id": "confirmed-7278768c7b4ecd41-1",
+      "box": [
+        375.1,
+        268.905,
+        536.3,
+        288.925
+      ],
+      "sources": [
+        {
+          "path": "00377_ratcatcher.png",
+          "file_sha256": "39b248002c4a6115ca0b079658a94f60b67779675d552e1e2f8f4e3631caf215",
+          "image_id": "7278768c7b4ecd41282c4dd18e748a72063a39376dfaa2861a650d80528eaf97",
+          "width": 775,
+          "height": 455,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/locationdetailsprites_assets_all.bundle",
+            "serialized_file": "CAB-1bd6dafe39aed7e66c9b1756a0b24921",
+            "path_id": -370787506005227279,
+            "texture_name": "ratcatcher"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\45.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 22,
+      "image_id": "6e258edc94b7d1c2f627916de19e5e125e5ac4d26c05206f00a6324c1c12d179",
+      "region_id": "confirmed-6e258edc94b7d1c2-0",
+      "box": [
+        34.688,
+        46.848,
+        93.952,
+        83.712
+      ],
+      "sources": [
+        {
+          "path": "00394_T_XB_Base_RT_Light_128x128.png",
+          "file_sha256": "95b177f799883d30f0c812407cdf9d3ffad62c26d03254e1a12d35154be1f847",
+          "image_id": "6e258edc94b7d1c2f627916de19e5e125e5ac4d26c05206f00a6324c1c12d179",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": -8779931116809965621,
+            "texture_name": "T_XB_Base_RT_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\34.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 23,
+      "image_id": "229ce99911d1e48eabff1467066978b073b944fae263b1d4ed3e348c87228a78",
+      "region_id": "confirmed-229ce99911d1e48e-0",
+      "box": [
+        51.456,
+        42.368,
+        76.032,
+        80.128
+      ],
+      "sources": [
+        {
+          "path": "00395_T_PC_F_Light_128x128.png",
+          "file_sha256": "c156d55d8a11d31ff382874d7bd9a9688c6caa0794f4d8bcbca9eef7bd3146a5",
+          "image_id": "229ce99911d1e48eabff1467066978b073b944fae263b1d4ed3e348c87228a78",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": -8585758233397668756,
+            "texture_name": "T_PC_F_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\8.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 24,
+      "image_id": "1e129f66906bd250f0281c8633bd592ac5e0a8a01a4b4c3c6de82db60665f647",
+      "region_id": "confirmed-1e129f66906bd250-0",
+      "box": [
+        21.632,
+        26.56,
+        42.112,
+        40.32
+      ],
+      "sources": [
+        {
+          "path": "00397_T_JC_Base_ZL_Light_64x64.png",
+          "file_sha256": "6ad159469cba0f9d2be9561fda02d3b3e337dad1d56ed31bc9554dd3b4fce0af",
+          "image_id": "1e129f66906bd250f0281c8633bd592ac5e0a8a01a4b4c3c6de82db60665f647",
+          "width": 64,
+          "height": 64,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": -8188141257264228748,
+            "texture_name": "T_JC_Base_ZL_Light_64x64"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\27.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 25,
+      "image_id": "a49651ac2c7f26803159d6091d973151f8df813480818f4d7849db86e2d04be4",
+      "region_id": "confirmed-a49651ac2c7f2680-0",
+      "box": [
+        37.248,
+        52.992,
+        84.352,
+        84.864
+      ],
+      "sources": [
+        {
+          "path": "00398_T_DS_R2_Light_128x128.png",
+          "file_sha256": "e9d04b2fb3596cf0e4159b08ed38f0dbbd14b0e2f7cc73de73ddb3c0a4f324d7",
+          "image_id": "a49651ac2c7f26803159d6091d973151f8df813480818f4d7849db86e2d04be4",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": -8014669770949200652,
+            "texture_name": "T_DS_R2_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\40.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 26,
+      "image_id": "083e61fc6655d44751942729494add86dec3c12cf55bc4b0911d027278d71208",
+      "region_id": "confirmed-083e61fc6655d447-0",
+      "box": [
+        24.064,
+        49.664,
+        110.08,
+        76.16
+      ],
+      "sources": [
+        {
+          "path": "00399_T_PC_ENTER2_Light_128x128.png",
+          "file_sha256": "726fb0edd78b2fb1e77a2a12856cf4472a883c13b3fb13f54acac81f29840cf0",
+          "image_id": "083e61fc6655d44751942729494add86dec3c12cf55bc4b0911d027278d71208",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": -7905963003457842454,
+            "texture_name": "T_PC_ENTER2_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "按原图实际可见的字形核对并标记对应区域。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\45269a6fdb00129ab58e24faa1b04ba554049a78d48274f0a13be223539587eb\\9.png",
+        "package_hash": "9d88ab77260687c612739fa4fac02cb41bd326b0e78cf78a11f94ccd0310d041"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "1a2b23eb82f70bd0e6acc47c8984860d2af6017026abd58bd53e11e4a1003dd6",
+      "region_id": "confirmed-1a2b23eb82f70bd0-0",
+      "box": [
+        41.728,
+        47.36,
+        84.736,
+        84.224
+      ],
+      "sources": [
+        {
+          "path": "00400_T_DS_Base_L1_Light_128x128.png",
+          "file_sha256": "8e7de2040ec76dd1be6f91444ab6064e8ce28c72751d57782f04a4cc9072d9ed",
+          "image_id": "1a2b23eb82f70bd0e6acc47c8984860d2af6017026abd58bd53e11e4a1003dd6",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": -7901730698959560255,
+            "texture_name": "T_DS_Base_L1_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\4.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 28,
+      "image_id": "8c54d805025fd66408e060e10a0abe8239c02f100f399b80c8a95a475c3368a7",
+      "region_id": "confirmed-8c54d805025fd664-0",
+      "box": [
+        23.168,
+        48.512,
+        101.504,
+        79.232
+      ],
+      "sources": [
+        {
+          "path": "00401_T_PC_PgDn_Light_128x128.png",
+          "file_sha256": "161a024dcc582b21b647711ca0896fae7a5130cbc8f638ef3ec71244fd2c6d6d",
+          "image_id": "8c54d805025fd66408e060e10a0abe8239c02f100f399b80c8a95a475c3368a7",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": -7845286755609267106,
+            "texture_name": "T_PC_PgDn_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\9.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 29,
+      "image_id": "f974b94b3c867069478180d836b4e28a07cdf99d968755905a4b525ffd8b504c",
+      "region_id": "confirmed-f974b94b3c867069-0",
+      "box": [
+        33.536,
+        46.976,
+        94.848,
+        84.608
+      ],
+      "sources": [
+        {
+          "path": "00405_T_XB_Base_RB_Light_128x128.png",
+          "file_sha256": "f82021b4f9e4c1dc679ad6a66b382f52af9e862febad5232b0b094a1364b94f0",
+          "image_id": "f974b94b3c867069478180d836b4e28a07cdf99d968755905a4b525ffd8b504c",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": -5110066833563270418,
+            "texture_name": "T_XB_Base_RB_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\47.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 30,
+      "image_id": "a82f1479c79b31a32aa09a6698546ef4b4ffee869f2b96d2bb21a7656ebe96ea",
+      "region_id": "confirmed-a82f1479c79b31a3-0",
+      "box": [
+        46.976,
+        52.608,
+        90.624,
+        84.864
+      ],
+      "sources": [
+        {
+          "path": "00406_T_DS_L2_Light_128x128.png",
+          "file_sha256": "65e83e2c339bcac47405a23600b79980d1eebdce4e5b62179704ebb8a727df0a",
+          "image_id": "a82f1479c79b31a32aa09a6698546ef4b4ffee869f2b96d2bb21a7656ebe96ea",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": -5041347165659218052,
+            "texture_name": "T_DS_L2_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\41.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 31,
+      "image_id": "9ea0e680524612267693a177e8ad4a6abeb2773d6e6ae9f152469b4f48f33968",
+      "region_id": "confirmed-9ea0e68052461226-0",
+      "box": [
+        37.12,
+        47.488,
+        91.008,
+        84.736
+      ],
+      "sources": [
+        {
+          "path": "00407_T_DS_Base_R1_Light_128x128.png",
+          "file_sha256": "1486f91d8e61a5a6507fb5af4a082e11370cf493eb53c66c46f4404d98ce4dfb",
+          "image_id": "9ea0e680524612267693a177e8ad4a6abeb2773d6e6ae9f152469b4f48f33968",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": -4961009508667432373,
+            "texture_name": "T_DS_Base_R1_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\37.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 32,
+      "image_id": "f70da179379189b1e1722732e5c20541149bc4da68e19e72a1726c82d4988918",
+      "region_id": "confirmed-f70da179379189b1-0",
+      "box": [
+        18.176,
+        15.872,
+        106.88,
+        34.688
+      ],
+      "sources": [
+        {
+          "path": "00408_T_DS_Options_Light_128x128.png",
+          "file_sha256": "065da04c853380554a262ca940a90688cf45ff670e24c86cb6a14eb480982225",
+          "image_id": "f70da179379189b1e1722732e5c20541149bc4da68e19e72a1726c82d4988918",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": -4713539461057294020,
+            "texture_name": "T_DS_Options_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\46.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 33,
+      "image_id": "51def660957668a55bcb46da9d859e31f24caa3475ad04a02bae5837f22a35f0",
+      "region_id": "confirmed-51def660957668a5-0",
+      "box": [
+        31.744,
+        46.976,
+        96.768,
+        84.736
+      ],
+      "sources": [
+        {
+          "path": "00409_T_JC_Base_ZR_Light_128x128.png",
+          "file_sha256": "3a885fc2cc8eccad0ff6b6bc834824cf647965ba2595a11b151abc77efc9ea4f",
+          "image_id": "51def660957668a55bcb46da9d859e31f24caa3475ad04a02bae5837f22a35f0",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": -4281511715168053520,
+            "texture_name": "T_JC_Base_ZR_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\32.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 34,
+      "image_id": "00cb765ca0b1ebd71275de7dbf6d0457f8fed7041102953baf0ea3d44fcee838",
+      "region_id": "confirmed-00cb765ca0b1ebd7-0",
+      "box": [
+        27.648,
+        46.72,
+        100.608,
+        81.792
+      ],
+      "sources": [
+        {
+          "path": "00414_T_PC_Bspace_Light_128x128.png",
+          "file_sha256": "c47cfe34bf2c61d88e482a0b3a8d3a6e39cc33edadaf4e9866a9053d558bcbdf",
+          "image_id": "00cb765ca0b1ebd71275de7dbf6d0457f8fed7041102953baf0ea3d44fcee838",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": -2793818003446616775,
+            "texture_name": "T_PC_Bspace_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\26.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 35,
+      "image_id": "cad6e566e73d5dd52e04b4ee149a5dd82c4cb01831f6946de69f00a4c97c7221",
+      "region_id": "confirmed-cad6e566e73d5dd5-0",
+      "box": [
+        37.248,
+        46.72,
+        93.056,
+        76.032
+      ],
+      "sources": [
+        {
+          "path": "00416_T_PC_TAB_Light_128x128.png",
+          "file_sha256": "cda701878b3e244557e5bd59c2c3496be53483a4f5a7713f87ab02fccd517abc",
+          "image_id": "cad6e566e73d5dd52e04b4ee149a5dd82c4cb01831f6946de69f00a4c97c7221",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": -2359905176398953927,
+            "texture_name": "T_PC_TAB_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\45.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 24,
+      "image_id": "ab754575bf686d8a50b88a5910c4afc4e6a8c95cc973e5f22b268d66711b0d8f",
+      "region_id": "confirmed-ab754575bf686d8a-0",
+      "box": [
+        34.688,
+        46.336,
+        93.184,
+        83.84
+      ],
+      "sources": [
+        {
+          "path": "00417_T_JC_Base_ZL_Light_128x128.png",
+          "file_sha256": "c2875c1adfa8eb8ca334f1c6054d153581d97093cc8a0fb4c938d9f90b3d449a",
+          "image_id": "ab754575bf686d8a50b88a5910c4afc4e6a8c95cc973e5f22b268d66711b0d8f",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": 146724037050472997,
+            "texture_name": "T_JC_Base_ZL_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\42.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 36,
+      "image_id": "d1961b4ee34e1d505b5a06d6d3c25286fa69f33615f07e9f1aa47fad4e9a436c",
+      "region_id": "confirmed-d1961b4ee34e1d50-0",
+      "box": [
+        36.864,
+        44.8,
+        90.624,
+        82.944
+      ],
+      "sources": [
+        {
+          "path": "00420_T_XB_Base_LT_Light_128x128.png",
+          "file_sha256": "514028b1a66e16a2cae2416add7b16f3d437c00fd07762882673ef17a81e1cd0",
+          "image_id": "d1961b4ee34e1d505b5a06d6d3c25286fa69f33615f07e9f1aa47fad4e9a436c",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": 1582125078992445493,
+            "texture_name": "T_XB_Base_LT_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\45.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 37,
+      "image_id": "4072fe07a01831a7ff783043545d850053dd4a7be8da4841ae8bd796762f6b46",
+      "region_id": "confirmed-4072fe07a01831a7-0",
+      "box": [
+        29.952,
+        16.128,
+        95.616,
+        35.2
+      ],
+      "sources": [
+        {
+          "path": "00422_ps_share.png",
+          "file_sha256": "cd0bff63947da1a019c66ad968512ee074937399225986f5e3e86ff7980c0dfb",
+          "image_id": "4072fe07a01831a7ff783043545d850053dd4a7be8da4841ae8bd796762f6b46",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": 2214228111771352533,
+            "texture_name": "ps share"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\29.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 38,
+      "image_id": "496f1f6b704872a20580a64e97edc3eac48d62550cb9775db3dc68eec002d78b",
+      "region_id": "confirmed-496f1f6b704872a2-0",
+      "box": [
+        25.408,
+        20.8,
+        39.552,
+        43.008
+      ],
+      "sources": [
+        {
+          "path": "00423_T_JC_B_Light_64x64.png",
+          "file_sha256": "55a72dfd057bb6fb78e31e294e317b57e571e57dc5bdad06237001ca55fe27f3",
+          "image_id": "496f1f6b704872a20580a64e97edc3eac48d62550cb9775db3dc68eec002d78b",
+          "width": 64,
+          "height": 64,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": 2389587031764004955,
+            "texture_name": "T_JC_B_Light_64x64"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\31.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 39,
+      "image_id": "2c448330f85aed08bbc0d11d4a8ee29205d75a444df1696c25b35047a81f55f6",
+      "region_id": "confirmed-2c448330f85aed08-0",
+      "box": [
+        24.96,
+        48.0,
+        97.536,
+        80.128
+      ],
+      "sources": [
+        {
+          "path": "00425_T_PC_PgUp_Light_128x128.png",
+          "file_sha256": "e40413701d5c2548463a31f13ac823e13d6e6c7bdd9ed515c9abe2cf441f15bd",
+          "image_id": "2c448330f85aed08bbc0d11d4a8ee29205d75a444df1696c25b35047a81f55f6",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": 4140705120704349362,
+            "texture_name": "T_PC_PgUp_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\28.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 33,
+      "image_id": "6532af695fa4f048a702370968835e7b9f89a764df0f017a0b1c3a162ad9c556",
+      "region_id": "confirmed-6532af695fa4f048-0",
+      "box": [
+        21.632,
+        26.56,
+        42.432,
+        40.768
+      ],
+      "sources": [
+        {
+          "path": "00430_T_JC_Base_UR_Light_64x64.png",
+          "file_sha256": "79dc61c48b1eda67ead246e7fd8727e8448a582b9e85fb6c5b3c76091598fbe7",
+          "image_id": "6532af695fa4f048a702370968835e7b9f89a764df0f017a0b1c3a162ad9c556",
+          "width": 64,
+          "height": 64,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": 5340042783697167141,
+            "texture_name": "T_JC_Base_UR_Light_64x64"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\33.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 40,
+      "image_id": "9b76255c69211a9c3ab886a6cc3a81b8314fc31705ce9f506a822ac79309fdf2",
+      "region_id": "confirmed-9b76255c69211a9c-0",
+      "box": [
+        36.096,
+        46.72,
+        92.672,
+        84.224
+      ],
+      "sources": [
+        {
+          "path": "00433_T_XB_Base_LB_Light_128x128.png",
+          "file_sha256": "bd95697ed91b17464573df82323b057a9e9ee6a9eca642a35f7932c311b6f30f",
+          "image_id": "9b76255c69211a9c3ab886a6cc3a81b8314fc31705ce9f506a822ac79309fdf2",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": 7391396034978369440,
+            "texture_name": "T_XB_Base_LB_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\36.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 41,
+      "image_id": "a55469c49d799ec134735d32f43bdbb8b50474544a2b73e901acec3dc5b549b9",
+      "region_id": "confirmed-a55469c49d799ec1-0",
+      "box": [
+        37.888,
+        47.36,
+        88.96,
+        75.904
+      ],
+      "sources": [
+        {
+          "path": "00434_T_PC_ESC_Light_128x128.png",
+          "file_sha256": "754e455f877696da2a99c99a7940313b3c9721fa51725f168c2163571dbec17d",
+          "image_id": "a55469c49d799ec134735d32f43bdbb8b50474544a2b73e901acec3dc5b549b9",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": 7691136048682587596,
+            "texture_name": "T_PC_ESC_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\20.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 42,
+      "image_id": "a12aafcfeba2bc1d6de052c1cffb28cdf44b0c060f73d9446bd2a423fabfa963",
+      "region_id": "confirmed-a12aafcfeba2bc1d-0",
+      "box": [
+        47.104,
+        43.776,
+        81.536,
+        79.744
+      ],
+      "sources": [
+        {
+          "path": "00437_T_XB_Base_Y_Light_128x128.png",
+          "file_sha256": "d2dbddbb4c207289893e1d8c04fa66aa77e83ad1b646068a450dfa0f3796f0af",
+          "image_id": "a12aafcfeba2bc1d6de052c1cffb28cdf44b0c060f73d9446bd2a423fabfa963",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/prompticons_assets_all.bundle",
+            "serialized_file": "CAB-482d017637b70de840cdcebe131b2837",
+            "path_id": 9084117299769824176,
+            "texture_name": "T_XB_Base_Y_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\39.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "350305ac9c434151830c7390ffd80a99e58b09c075f89961557780af60ef6050",
+      "region_id": "confirmed-350305ac9c434151-0",
+      "box": [
+        716.8,
+        1941.504,
+        1056.768,
+        2011.136
+      ],
+      "sources": [
+        {
+          "path": "00444_panorama_base_short.png",
+          "file_sha256": "a269dc0e45809aae6767d76a36d382dc367fa6caafe04277f1f101c6e9c39394",
+          "image_id": "350305ac9c434151830c7390ffd80a99e58b09c075f89961557780af60ef6050",
+          "width": 2048,
+          "height": 4096,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes-panoramaart_assets_all.bundle",
+            "serialized_file": "CAB-b5625e5a64a044dbe35f55ff24821353",
+            "path_id": -232153639343431738,
+            "texture_name": "panorama base short"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\14.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "350305ac9c434151830c7390ffd80a99e58b09c075f89961557780af60ef6050",
+      "region_id": "confirmed-350305ac9c434151-1",
+      "box": [
+        714.752,
+        3772.416,
+        1064.96,
+        3842.048
+      ],
+      "sources": [
+        {
+          "path": "00444_panorama_base_short.png",
+          "file_sha256": "a269dc0e45809aae6767d76a36d382dc367fa6caafe04277f1f101c6e9c39394",
+          "image_id": "350305ac9c434151830c7390ffd80a99e58b09c075f89961557780af60ef6050",
+          "width": 2048,
+          "height": 4096,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes-panoramaart_assets_all.bundle",
+            "serialized_file": "CAB-b5625e5a64a044dbe35f55ff24821353",
+            "path_id": -232153639343431738,
+            "texture_name": "panorama base short"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\14.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 43,
+      "image_id": "e319827c02c5a3504b9b1e04d20e59dc75476f8fbebe0b952411672474706071",
+      "region_id": "confirmed-e319827c02c5a350-0",
+      "box": [
+        501.76,
+        434.176,
+        676.864,
+        454.656
+      ],
+      "sources": [
+        {
+          "path": "00459_icon_locations2.png",
+          "file_sha256": "cda99d4ef28e2713473bee924b2e49796911df748182dab5f09bb502369f106b",
+          "image_id": "e319827c02c5a3504b9b1e04d20e59dc75476f8fbebe0b952411672474706071",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_attichubmap.bundle",
+            "serialized_file": "CAB-f8b814e1e21fd52a35ab63c776e85274.sharedAssets",
+            "path_id": 76,
+            "texture_name": "icon locations2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\11.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 44,
+      "image_id": "3d02ca468b09e74c7b24b320d6e12871eee1472629d5f93eb7289a5c0797182e",
+      "region_id": "confirmed-3d02ca468b09e74c-0",
+      "box": [
+        79.872,
+        369.664,
+        236.544,
+        389.12
+      ],
+      "sources": [
+        {
+          "path": "00461_icon_locations.png",
+          "file_sha256": "47c229182d753f17634ecbdfde228a002e0f33bcfe33a64080607a6980290c27",
+          "image_id": "3d02ca468b09e74c7b24b320d6e12871eee1472629d5f93eb7289a5c0797182e",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_attichubmap.bundle",
+            "serialized_file": "CAB-f8b814e1e21fd52a35ab63c776e85274.sharedAssets",
+            "path_id": 79,
+            "texture_name": "icon locations"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\18.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "3d02ca468b09e74c7b24b320d6e12871eee1472629d5f93eb7289a5c0797182e",
+      "region_id": "confirmed-3d02ca468b09e74c-1",
+      "box": [
+        82.944,
+        387.072,
+        236.544,
+        406.528
+      ],
+      "sources": [
+        {
+          "path": "00461_icon_locations.png",
+          "file_sha256": "47c229182d753f17634ecbdfde228a002e0f33bcfe33a64080607a6980290c27",
+          "image_id": "3d02ca468b09e74c7b24b320d6e12871eee1472629d5f93eb7289a5c0797182e",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_attichubmap.bundle",
+            "serialized_file": "CAB-f8b814e1e21fd52a35ab63c776e85274.sharedAssets",
+            "path_id": 79,
+            "texture_name": "icon locations"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\18.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "fd23202b4b3606b9b83143a639f2667b83584c74e10dd437371d023108d5889c",
+      "region_id": "confirmed-fd23202b4b3606b9-0",
+      "box": [
+        434.983,
+        847.55,
+        708.797,
+        891.77
+      ],
+      "sources": [
+        {
+          "path": "00463_attic_window_base.png",
+          "file_sha256": "7318a9cf01cf21a3cff88e405c35c1287571d4f68134f896ce032aa85ece864a",
+          "image_id": "fd23202b4b3606b9b83143a639f2667b83584c74e10dd437371d023108d5889c",
+          "width": 1733,
+          "height": 1474,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_atticwindow.bundle",
+            "serialized_file": "CAB-7146d29b2f9d440f323ffcfd07e35026.sharedAssets",
+            "path_id": 53,
+            "texture_name": "attic window base"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\24.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "bec5eba4e9f8f2ee5f4bfaa165e0c8a7f63a0cdded34c494c3679875ddd6d0fd",
+      "region_id": "confirmed-bec5eba4e9f8f2ee-0",
+      "box": [
+        98.304,
+        849.92,
+        147.456,
+        907.264
+      ],
+      "sources": [
+        {
+          "path": "00465_past_select_dummies.png",
+          "file_sha256": "7e2cb7360907ab3320e4ce34536acbfca8fd3ce9b6f621a7e38e27cafe7f8ec1",
+          "image_id": "bec5eba4e9f8f2ee5f4bfaa165e0c8a7f63a0cdded34c494c3679875ddd6d0fd",
+          "width": 1024,
+          "height": 2048,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_backstoryselection.bundle",
+            "serialized_file": "CAB-3d792f25a2f2fca184f50862bb9e9cf8.sharedAssets",
+            "path_id": 48,
+            "texture_name": "past select dummies"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\35.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "120637679ec35531e2a8308876b0ee4d5fdb31436769b1f2bccc258fab88d689",
+      "region_id": "confirmed-120637679ec35531-0",
+      "box": [
+        113.538,
+        307.04,
+        171.648,
+        368.448
+      ],
+      "sources": [
+        {
+          "path": "00467_testmannequin.png",
+          "file_sha256": "57b6a300a260103ec1ddbb76fb55e5b9473c35eeb03d7bb57a73cefd658386a9",
+          "image_id": "120637679ec35531e2a8308876b0ee4d5fdb31436769b1f2bccc258fab88d689",
+          "width": 447,
+          "height": 808,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_backstoryselection.bundle",
+            "serialized_file": "CAB-3d792f25a2f2fca184f50862bb9e9cf8.sharedAssets",
+            "path_id": 51,
+            "texture_name": "testmannequin"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "按原图实际可见的字形核对并标记对应区域。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\45269a6fdb00129ab58e24faa1b04ba554049a78d48274f0a13be223539587eb\\18.png",
+        "package_hash": "9d88ab77260687c612739fa4fac02cb41bd326b0e78cf78a11f94ccd0310d041"
+      }
+    },
+    {
+      "csv_row": 45,
+      "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+      "region_id": "confirmed-f6e82920cb7f6350-0",
+      "box": [
+        101.76,
+        44.28,
+        393.6,
+        111.24
+      ],
+      "sources": [
+        {
+          "path": "00477_summary_screen.png",
+          "file_sha256": "4ecd02b82286f7879f6eb6a2e6084db8460eeb8abba961167e7b8e52cc3a7bf4",
+          "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_charactercreationsummaryscreen.bundle",
+            "serialized_file": "CAB-d5bdb53c0169c495f1d9167a2f086421.sharedAssets",
+            "path_id": 52,
+            "texture_name": "summary screen"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\19.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 46,
+      "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+      "region_id": "confirmed-f6e82920cb7f6350-1",
+      "box": [
+        276.48,
+        105.84,
+        656.64,
+        141.48
+      ],
+      "sources": [
+        {
+          "path": "00477_summary_screen.png",
+          "file_sha256": "4ecd02b82286f7879f6eb6a2e6084db8460eeb8abba961167e7b8e52cc3a7bf4",
+          "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_charactercreationsummaryscreen.bundle",
+            "serialized_file": "CAB-d5bdb53c0169c495f1d9167a2f086421.sharedAssets",
+            "path_id": 52,
+            "texture_name": "summary screen"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\19.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 47,
+      "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+      "region_id": "confirmed-f6e82920cb7f6350-2",
+      "box": [
+        462.72,
+        334.8,
+        576.0,
+        385.56
+      ],
+      "sources": [
+        {
+          "path": "00477_summary_screen.png",
+          "file_sha256": "4ecd02b82286f7879f6eb6a2e6084db8460eeb8abba961167e7b8e52cc3a7bf4",
+          "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_charactercreationsummaryscreen.bundle",
+            "serialized_file": "CAB-d5bdb53c0169c495f1d9167a2f086421.sharedAssets",
+            "path_id": 52,
+            "texture_name": "summary screen"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\19.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 48,
+      "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+      "region_id": "confirmed-f6e82920cb7f6350-3",
+      "box": [
+        501.12,
+        383.4,
+        1050.24,
+        454.68
+      ],
+      "sources": [
+        {
+          "path": "00477_summary_screen.png",
+          "file_sha256": "4ecd02b82286f7879f6eb6a2e6084db8460eeb8abba961167e7b8e52cc3a7bf4",
+          "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_charactercreationsummaryscreen.bundle",
+            "serialized_file": "CAB-d5bdb53c0169c495f1d9167a2f086421.sharedAssets",
+            "path_id": 52,
+            "texture_name": "summary screen"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\19.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 49,
+      "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+      "region_id": "confirmed-f6e82920cb7f6350-4",
+      "box": [
+        460.8,
+        507.6,
+        579.84,
+        563.76
+      ],
+      "sources": [
+        {
+          "path": "00477_summary_screen.png",
+          "file_sha256": "4ecd02b82286f7879f6eb6a2e6084db8460eeb8abba961167e7b8e52cc3a7bf4",
+          "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_charactercreationsummaryscreen.bundle",
+            "serialized_file": "CAB-d5bdb53c0169c495f1d9167a2f086421.sharedAssets",
+            "path_id": 52,
+            "texture_name": "summary screen"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\19.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 50,
+      "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+      "region_id": "confirmed-f6e82920cb7f6350-5",
+      "box": [
+        503.04,
+        561.6,
+        871.68,
+        627.48
+      ],
+      "sources": [
+        {
+          "path": "00477_summary_screen.png",
+          "file_sha256": "4ecd02b82286f7879f6eb6a2e6084db8460eeb8abba961167e7b8e52cc3a7bf4",
+          "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_charactercreationsummaryscreen.bundle",
+            "serialized_file": "CAB-d5bdb53c0169c495f1d9167a2f086421.sharedAssets",
+            "path_id": 52,
+            "texture_name": "summary screen"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\19.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 51,
+      "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+      "region_id": "confirmed-f6e82920cb7f6350-6",
+      "box": [
+        458.88,
+        675.0,
+        798.72,
+        734.4
+      ],
+      "sources": [
+        {
+          "path": "00477_summary_screen.png",
+          "file_sha256": "4ecd02b82286f7879f6eb6a2e6084db8460eeb8abba961167e7b8e52cc3a7bf4",
+          "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_charactercreationsummaryscreen.bundle",
+            "serialized_file": "CAB-d5bdb53c0169c495f1d9167a2f086421.sharedAssets",
+            "path_id": 52,
+            "texture_name": "summary screen"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\19.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 52,
+      "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+      "region_id": "confirmed-f6e82920cb7f6350-7",
+      "box": [
+        506.88,
+        729.0,
+        950.4,
+        792.72
+      ],
+      "sources": [
+        {
+          "path": "00477_summary_screen.png",
+          "file_sha256": "4ecd02b82286f7879f6eb6a2e6084db8460eeb8abba961167e7b8e52cc3a7bf4",
+          "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_charactercreationsummaryscreen.bundle",
+            "serialized_file": "CAB-d5bdb53c0169c495f1d9167a2f086421.sharedAssets",
+            "path_id": 52,
+            "texture_name": "summary screen"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\19.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 53,
+      "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+      "region_id": "confirmed-f6e82920cb7f6350-8",
+      "box": [
+        1036.8,
+        658.8,
+        1157.76,
+        709.56
+      ],
+      "sources": [
+        {
+          "path": "00477_summary_screen.png",
+          "file_sha256": "4ecd02b82286f7879f6eb6a2e6084db8460eeb8abba961167e7b8e52cc3a7bf4",
+          "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_charactercreationsummaryscreen.bundle",
+            "serialized_file": "CAB-d5bdb53c0169c495f1d9167a2f086421.sharedAssets",
+            "path_id": 52,
+            "texture_name": "summary screen"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\19.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 54,
+      "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+      "region_id": "confirmed-f6e82920cb7f6350-9",
+      "box": [
+        1489.92,
+        943.92,
+        1752.96,
+        999.0
+      ],
+      "sources": [
+        {
+          "path": "00477_summary_screen.png",
+          "file_sha256": "4ecd02b82286f7879f6eb6a2e6084db8460eeb8abba961167e7b8e52cc3a7bf4",
+          "image_id": "f6e82920cb7f6350ff9c275ac7d6de4a147dd54a9462df3b2fb68535eff5fdba",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_charactercreationsummaryscreen.bundle",
+            "serialized_file": "CAB-d5bdb53c0169c495f1d9167a2f086421.sharedAssets",
+            "path_id": 52,
+            "texture_name": "summary screen"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\19.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "607be59b47c78d125c01da4568f60eaee420eef47c79e5083f4816a8f8365d62",
+      "region_id": "confirmed-607be59b47c78d12-0",
+      "box": [
+        706.56,
+        2859.008,
+        1062.912,
+        2928.64
+      ],
+      "sources": [
+        {
+          "path": "00491_panorama_base_short_layered.png",
+          "file_sha256": "cc21143a56cca7825c236c2d8ad1b02cf227969ce09826f51bacbdbbe0a4f2c6",
+          "image_id": "607be59b47c78d125c01da4568f60eaee420eef47c79e5083f4816a8f8365d62",
+          "width": 2048,
+          "height": 4096,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_cityscape.bundle",
+            "serialized_file": "CAB-8db0654e1af71ffa703a3196b10cb33f.sharedAssets",
+            "path_id": 62,
+            "texture_name": "panorama base short layered"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\29.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "b343362be21de9dfc47033df410dd6e3bf8c6f566600c229baae54776b70d2db",
+      "region_id": "confirmed-b343362be21de9df-0",
+      "box": [
+        749.568,
+        1413.12,
+        1097.728,
+        1515.52
+      ],
+      "sources": [
+        {
+          "path": "00516_Fall_sheet.png",
+          "file_sha256": "37928931288bb92ceb8615798e490ed213d59574ec1468160eaed3a9d6d8d4a5",
+          "image_id": "b343362be21de9dfc47033df410dd6e3bf8c6f566600c229baae54776b70d2db",
+          "width": 2048,
+          "height": 4096,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_fallflashback.bundle",
+            "serialized_file": "CAB-b932c34d8ca7ff03c4ab32c6fcfbb7f5.sharedAssets",
+            "path_id": 54,
+            "texture_name": "Fall sheet"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\28.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "b343362be21de9dfc47033df410dd6e3bf8c6f566600c229baae54776b70d2db",
+      "region_id": "confirmed-b343362be21de9df-1",
+      "box": [
+        751.616,
+        3751.936,
+        1105.92,
+        3850.24
+      ],
+      "sources": [
+        {
+          "path": "00516_Fall_sheet.png",
+          "file_sha256": "37928931288bb92ceb8615798e490ed213d59574ec1468160eaed3a9d6d8d4a5",
+          "image_id": "b343362be21de9dfc47033df410dd6e3bf8c6f566600c229baae54776b70d2db",
+          "width": 2048,
+          "height": 4096,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_fallflashback.bundle",
+            "serialized_file": "CAB-b932c34d8ca7ff03c4ab32c6fcfbb7f5.sharedAssets",
+            "path_id": 54,
+            "texture_name": "Fall sheet"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\28.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "4446fcc05765d1a2c0bc3a536dbfb206637f668cdbccde0d027a9e19f983685b",
+      "region_id": "confirmed-4446fcc05765d1a2-0",
+      "box": [
+        66.69,
+        51.342,
+        964.44,
+        135.192
+      ],
+      "sources": [
+        {
+          "path": "00518_rat_catcher_sign.png",
+          "file_sha256": "f5b416608200be12c92fa595344aacd9cb957e63259c2ea322d8a37819c340d1",
+          "image_id": "4446fcc05765d1a2c0bc3a536dbfb206637f668cdbccde0d027a9e19f983685b",
+          "width": 1026,
+          "height": 258,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_ferret.bundle",
+            "serialized_file": "CAB-118760ddd8a641e639b5b11fc0c87282.sharedAssets",
+            "path_id": 49,
+            "texture_name": "rat catcher sign"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\19.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 55,
+      "image_id": "4446fcc05765d1a2c0bc3a536dbfb206637f668cdbccde0d027a9e19f983685b",
+      "region_id": "confirmed-4446fcc05765d1a2-1",
+      "box": [
+        134.406,
+        155.316,
+        903.906,
+        218.01
+      ],
+      "sources": [
+        {
+          "path": "00518_rat_catcher_sign.png",
+          "file_sha256": "f5b416608200be12c92fa595344aacd9cb957e63259c2ea322d8a37819c340d1",
+          "image_id": "4446fcc05765d1a2c0bc3a536dbfb206637f668cdbccde0d027a9e19f983685b",
+          "width": 1026,
+          "height": 258,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_ferret.bundle",
+            "serialized_file": "CAB-118760ddd8a641e639b5b11fc0c87282.sharedAssets",
+            "path_id": 49,
+            "texture_name": "rat catcher sign"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\19.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "de9cc5ad5013c241432b2ea49edebe83f1bb5d3579a22b0397ccf4bce2d4292c",
+      "region_id": "confirmed-de9cc5ad5013c241-0",
+      "box": [
+        1916.928,
+        1338.624,
+        2859.008,
+        1456.128
+      ],
+      "sources": [
+        {
+          "path": "00520_rat_catcher_base.png",
+          "file_sha256": "6aa5607ad5b1387685caa0952f6a2bb311d951de12b550a520d282cd4fc348f6",
+          "image_id": "de9cc5ad5013c241432b2ea49edebe83f1bb5d3579a22b0397ccf4bce2d4292c",
+          "width": 4096,
+          "height": 2304,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_ferret.bundle",
+            "serialized_file": "CAB-118760ddd8a641e639b5b11fc0c87282.sharedAssets",
+            "path_id": 51,
+            "texture_name": "rat catcher base"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\7.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "de9cc5ad5013c241432b2ea49edebe83f1bb5d3579a22b0397ccf4bce2d4292c",
+      "region_id": "confirmed-de9cc5ad5013c241-1",
+      "box": [
+        2007.04,
+        1437.696,
+        2789.376,
+        1520.64
+      ],
+      "sources": [
+        {
+          "path": "00520_rat_catcher_base.png",
+          "file_sha256": "6aa5607ad5b1387685caa0952f6a2bb311d951de12b550a520d282cd4fc348f6",
+          "image_id": "de9cc5ad5013c241432b2ea49edebe83f1bb5d3579a22b0397ccf4bce2d4292c",
+          "width": 4096,
+          "height": 2304,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_ferret.bundle",
+            "serialized_file": "CAB-118760ddd8a641e639b5b11fc0c87282.sharedAssets",
+            "path_id": 51,
+            "texture_name": "rat catcher base"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\7.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "3b02f44aba15ec1fd44ee6ccd04cbbba6de60bfb6a6a5c47cf79f1244882f7f8",
+      "region_id": "confirmed-3b02f44aba15ec1f-0",
+      "box": [
+        1945.6,
+        951.5,
+        2883.584,
+        1035.232
+      ],
+      "sources": [
+        {
+          "path": "00521_rat_catcher_midground.png",
+          "file_sha256": "1106173a51024af8f8e60cbe7f8dc04a59ac5b8f2f2dc693d326d7c2cbfc97c0",
+          "image_id": "3b02f44aba15ec1fd44ee6ccd04cbbba6de60bfb6a6a5c47cf79f1244882f7f8",
+          "width": 4096,
+          "height": 1903,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_ferret.bundle",
+            "serialized_file": "CAB-118760ddd8a641e639b5b11fc0c87282.sharedAssets",
+            "path_id": 52,
+            "texture_name": "rat catcher midground"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\17.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "3b02f44aba15ec1fd44ee6ccd04cbbba6de60bfb6a6a5c47cf79f1244882f7f8",
+      "region_id": "confirmed-3b02f44aba15ec1f-1",
+      "box": [
+        2011.136,
+        1029.523,
+        2826.24,
+        1118.964
+      ],
+      "sources": [
+        {
+          "path": "00521_rat_catcher_midground.png",
+          "file_sha256": "1106173a51024af8f8e60cbe7f8dc04a59ac5b8f2f2dc693d326d7c2cbfc97c0",
+          "image_id": "3b02f44aba15ec1fd44ee6ccd04cbbba6de60bfb6a6a5c47cf79f1244882f7f8",
+          "width": 4096,
+          "height": 1903,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_ferret.bundle",
+            "serialized_file": "CAB-118760ddd8a641e639b5b11fc0c87282.sharedAssets",
+            "path_id": 52,
+            "texture_name": "rat catcher midground"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\17.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "87e3d5cc1c360d8a262a1568250bd1936d6e45abf921efca874a00f422181a9f",
+      "region_id": "confirmed-87e3d5cc1c360d8a-0",
+      "box": [
+        540.672,
+        256.368,
+        1302.528,
+        437.472
+      ],
+      "sources": [
+        {
+          "path": "00536_market_base.png",
+          "file_sha256": "0f832760cdc38ecd357c7b2b8850e45c9896c1195778694150ef7be801629416",
+          "image_id": "87e3d5cc1c360d8a262a1568250bd1936d6e45abf921efca874a00f422181a9f",
+          "width": 4096,
+          "height": 2352,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_market.bundle",
+            "serialized_file": "CAB-4407b2b4c7c8becc17da091b756e7d57.sharedAssets",
+            "path_id": 44,
+            "texture_name": "market base"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\6.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "87e3d5cc1c360d8a262a1568250bd1936d6e45abf921efca874a00f422181a9f",
+      "region_id": "confirmed-87e3d5cc1c360d8a-1",
+      "box": [
+        344.064,
+        345.744,
+        1437.696,
+        526.848
+      ],
+      "sources": [
+        {
+          "path": "00536_market_base.png",
+          "file_sha256": "0f832760cdc38ecd357c7b2b8850e45c9896c1195778694150ef7be801629416",
+          "image_id": "87e3d5cc1c360d8a262a1568250bd1936d6e45abf921efca874a00f422181a9f",
+          "width": 4096,
+          "height": 2352,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_market.bundle",
+            "serialized_file": "CAB-4407b2b4c7c8becc17da091b756e7d57.sharedAssets",
+            "path_id": 44,
+            "texture_name": "market base"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\6.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "87e3d5cc1c360d8a262a1568250bd1936d6e45abf921efca874a00f422181a9f",
+      "region_id": "confirmed-87e3d5cc1c360d8a-2",
+      "box": [
+        389.12,
+        468.048,
+        1380.352,
+        618.576
+      ],
+      "sources": [
+        {
+          "path": "00536_market_base.png",
+          "file_sha256": "0f832760cdc38ecd357c7b2b8850e45c9896c1195778694150ef7be801629416",
+          "image_id": "87e3d5cc1c360d8a262a1568250bd1936d6e45abf921efca874a00f422181a9f",
+          "width": 4096,
+          "height": 2352,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_market.bundle",
+            "serialized_file": "CAB-4407b2b4c7c8becc17da091b756e7d57.sharedAssets",
+            "path_id": 44,
+            "texture_name": "market base"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\6.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "87e3d5cc1c360d8a262a1568250bd1936d6e45abf921efca874a00f422181a9f",
+      "region_id": "confirmed-87e3d5cc1c360d8a-3",
+      "box": [
+        1515.52,
+        329.28,
+        2461.696,
+        526.848
+      ],
+      "sources": [
+        {
+          "path": "00536_market_base.png",
+          "file_sha256": "0f832760cdc38ecd357c7b2b8850e45c9896c1195778694150ef7be801629416",
+          "image_id": "87e3d5cc1c360d8a262a1568250bd1936d6e45abf921efca874a00f422181a9f",
+          "width": 4096,
+          "height": 2352,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_market.bundle",
+            "serialized_file": "CAB-4407b2b4c7c8becc17da091b756e7d57.sharedAssets",
+            "path_id": 44,
+            "texture_name": "market base"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\6.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "87e3d5cc1c360d8a262a1568250bd1936d6e45abf921efca874a00f422181a9f",
+      "region_id": "confirmed-87e3d5cc1c360d8a-4",
+      "box": [
+        1589.248,
+        451.584,
+        2375.68,
+        604.464
+      ],
+      "sources": [
+        {
+          "path": "00536_market_base.png",
+          "file_sha256": "0f832760cdc38ecd357c7b2b8850e45c9896c1195778694150ef7be801629416",
+          "image_id": "87e3d5cc1c360d8a262a1568250bd1936d6e45abf921efca874a00f422181a9f",
+          "width": 4096,
+          "height": 2352,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_market.bundle",
+            "serialized_file": "CAB-4407b2b4c7c8becc17da091b756e7d57.sharedAssets",
+            "path_id": 44,
+            "texture_name": "market base"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\6.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "87e3d5cc1c360d8a262a1568250bd1936d6e45abf921efca874a00f422181a9f",
+      "region_id": "confirmed-87e3d5cc1c360d8a-5",
+      "box": [
+        3465.216,
+        1432.368,
+        3739.648,
+        1768.704
+      ],
+      "sources": [
+        {
+          "path": "00536_market_base.png",
+          "file_sha256": "0f832760cdc38ecd357c7b2b8850e45c9896c1195778694150ef7be801629416",
+          "image_id": "87e3d5cc1c360d8a262a1568250bd1936d6e45abf921efca874a00f422181a9f",
+          "width": 4096,
+          "height": 2352,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_market.bundle",
+            "serialized_file": "CAB-4407b2b4c7c8becc17da091b756e7d57.sharedAssets",
+            "path_id": 44,
+            "texture_name": "market base"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\6.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "8894f7a40cf5ac016481c27c9f4b2141ade760122dc73810d4a4b6fc630f8d51",
+      "region_id": "confirmed-8894f7a40cf5ac01-0",
+      "box": [
+        23.68,
+        23.616,
+        40.64,
+        40.896
+      ],
+      "sources": [
+        {
+          "path": "00542_T_DS4_Base_L1_Light_64x64.png",
+          "file_sha256": "8d874983211385babf13673754abc65822afb8fb0f27e7665eca26d691209afa",
+          "image_id": "8894f7a40cf5ac016481c27c9f4b2141ade760122dc73810d4a4b6fc630f8d51",
+          "width": 64,
+          "height": 64,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_nameandtitleselection.bundle",
+            "serialized_file": "CAB-790f18c0efe69afb94c0dbd8b4bfe33d.sharedAssets",
+            "path_id": 65,
+            "texture_name": "T_DS4_Base_L1_Light_64x64"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\35.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 56,
+      "image_id": "77f2c99bd8dc5655ab00187859f2e5936049b02fc5748c5064e695e63b6bfe50",
+      "region_id": "confirmed-77f2c99bd8dc5655-0",
+      "box": [
+        24.32,
+        27.712,
+        41.344,
+        38.784
+      ],
+      "sources": [
+        {
+          "path": "00545_T_JC_LS_Btn_Light_64x64.png",
+          "file_sha256": "9363dbc2c92055e978a2e057165c4dbc7e87ded1f937ec79d6b1a06b416f60c6",
+          "image_id": "77f2c99bd8dc5655ab00187859f2e5936049b02fc5748c5064e695e63b6bfe50",
+          "width": 64,
+          "height": 64,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_nameandtitleselection.bundle",
+            "serialized_file": "CAB-790f18c0efe69afb94c0dbd8b4bfe33d.sharedAssets",
+            "path_id": 68,
+            "texture_name": "T_JC_LS_Btn_Light_64x64"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\48.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 31,
+      "image_id": "44c0bca1e6c442d4ba6d3d3b5953c6a70d6f1b9b3b95334429c620822c475b55",
+      "region_id": "confirmed-44c0bca1e6c442d4-0",
+      "box": [
+        22.656,
+        23.232,
+        42.816,
+        38.976
+      ],
+      "sources": [
+        {
+          "path": "00546_T_DS4_Base_R1_Light_64x64.png",
+          "file_sha256": "b8c4c888528757faf0c778280cbc9bdf9902e42e524bfcfe4474938f8d3404c4",
+          "image_id": "44c0bca1e6c442d4ba6d3d3b5953c6a70d6f1b9b3b95334429c620822c475b55",
+          "width": 64,
+          "height": 64,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_nameandtitleselection.bundle",
+            "serialized_file": "CAB-790f18c0efe69afb94c0dbd8b4bfe33d.sharedAssets",
+            "path_id": 69,
+            "texture_name": "T_DS4_Base_R1_Light_64x64"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\30.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 57,
+      "image_id": "5768b515da3e95169f6fd56009d7f3dac324f073edce78a39f5289e19433a08c",
+      "region_id": "confirmed-5768b515da3e9516-0",
+      "box": [
+        483.84,
+        271.08,
+        777.6,
+        352.08
+      ],
+      "sources": [
+        {
+          "path": "00552_name.png",
+          "file_sha256": "b3cdebf8547a693ebfd06def8131466cf39fbbfd8a7875395c096c5ab9404f3d",
+          "image_id": "5768b515da3e95169f6fd56009d7f3dac324f073edce78a39f5289e19433a08c",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_nameandtitleselection.bundle",
+            "serialized_file": "CAB-790f18c0efe69afb94c0dbd8b4bfe33d.sharedAssets",
+            "path_id": 75,
+            "texture_name": "name"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\24.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 58,
+      "image_id": "5768b515da3e95169f6fd56009d7f3dac324f073edce78a39f5289e19433a08c",
+      "region_id": "confirmed-5768b515da3e9516-1",
+      "box": [
+        604.8,
+        304.56,
+        1213.44,
+        374.76
+      ],
+      "sources": [
+        {
+          "path": "00552_name.png",
+          "file_sha256": "b3cdebf8547a693ebfd06def8131466cf39fbbfd8a7875395c096c5ab9404f3d",
+          "image_id": "5768b515da3e95169f6fd56009d7f3dac324f073edce78a39f5289e19433a08c",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_nameandtitleselection.bundle",
+            "serialized_file": "CAB-790f18c0efe69afb94c0dbd8b4bfe33d.sharedAssets",
+            "path_id": 75,
+            "texture_name": "name"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\24.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 59,
+      "image_id": "5768b515da3e95169f6fd56009d7f3dac324f073edce78a39f5289e19433a08c",
+      "region_id": "confirmed-5768b515da3e9516-2",
+      "box": [
+        211.2,
+        507.6,
+        604.8,
+        594.0
+      ],
+      "sources": [
+        {
+          "path": "00552_name.png",
+          "file_sha256": "b3cdebf8547a693ebfd06def8131466cf39fbbfd8a7875395c096c5ab9404f3d",
+          "image_id": "5768b515da3e95169f6fd56009d7f3dac324f073edce78a39f5289e19433a08c",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_nameandtitleselection.bundle",
+            "serialized_file": "CAB-790f18c0efe69afb94c0dbd8b4bfe33d.sharedAssets",
+            "path_id": 75,
+            "texture_name": "name"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\24.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 60,
+      "image_id": "5768b515da3e95169f6fd56009d7f3dac324f073edce78a39f5289e19433a08c",
+      "region_id": "confirmed-5768b515da3e9516-3",
+      "box": [
+        921.6,
+        482.76,
+        1221.12,
+        543.24
+      ],
+      "sources": [
+        {
+          "path": "00552_name.png",
+          "file_sha256": "b3cdebf8547a693ebfd06def8131466cf39fbbfd8a7875395c096c5ab9404f3d",
+          "image_id": "5768b515da3e95169f6fd56009d7f3dac324f073edce78a39f5289e19433a08c",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_nameandtitleselection.bundle",
+            "serialized_file": "CAB-790f18c0efe69afb94c0dbd8b4bfe33d.sharedAssets",
+            "path_id": 75,
+            "texture_name": "name"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\24.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 61,
+      "image_id": "5768b515da3e95169f6fd56009d7f3dac324f073edce78a39f5289e19433a08c",
+      "region_id": "confirmed-5768b515da3e9516-4",
+      "box": [
+        318.72,
+        631.8,
+        902.4,
+        731.16
+      ],
+      "sources": [
+        {
+          "path": "00552_name.png",
+          "file_sha256": "b3cdebf8547a693ebfd06def8131466cf39fbbfd8a7875395c096c5ab9404f3d",
+          "image_id": "5768b515da3e95169f6fd56009d7f3dac324f073edce78a39f5289e19433a08c",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_nameandtitleselection.bundle",
+            "serialized_file": "CAB-790f18c0efe69afb94c0dbd8b4bfe33d.sharedAssets",
+            "path_id": 75,
+            "texture_name": "name"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\24.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 62,
+      "image_id": "5768b515da3e95169f6fd56009d7f3dac324f073edce78a39f5289e19433a08c",
+      "region_id": "confirmed-5768b515da3e9516-5",
+      "box": [
+        1125.12,
+        623.16,
+        1424.64,
+        675.0
+      ],
+      "sources": [
+        {
+          "path": "00552_name.png",
+          "file_sha256": "b3cdebf8547a693ebfd06def8131466cf39fbbfd8a7875395c096c5ab9404f3d",
+          "image_id": "5768b515da3e95169f6fd56009d7f3dac324f073edce78a39f5289e19433a08c",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_nameandtitleselection.bundle",
+            "serialized_file": "CAB-790f18c0efe69afb94c0dbd8b4bfe33d.sharedAssets",
+            "path_id": 75,
+            "texture_name": "name"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\24.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 54,
+      "image_id": "5768b515da3e95169f6fd56009d7f3dac324f073edce78a39f5289e19433a08c",
+      "region_id": "confirmed-5768b515da3e9516-6",
+      "box": [
+        917.76,
+        827.28,
+        1150.08,
+        873.72
+      ],
+      "sources": [
+        {
+          "path": "00552_name.png",
+          "file_sha256": "b3cdebf8547a693ebfd06def8131466cf39fbbfd8a7875395c096c5ab9404f3d",
+          "image_id": "5768b515da3e95169f6fd56009d7f3dac324f073edce78a39f5289e19433a08c",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_nameandtitleselection.bundle",
+            "serialized_file": "CAB-790f18c0efe69afb94c0dbd8b4bfe33d.sharedAssets",
+            "path_id": 75,
+            "texture_name": "name"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\24.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 40,
+      "image_id": "a093011b97bd774b54f4210edafca140bf4b935e93c2987c494f3702a0704f69",
+      "region_id": "confirmed-a093011b97bd774b-0",
+      "box": [
+        21.184,
+        24.128,
+        42.624,
+        38.848
+      ],
+      "sources": [
+        {
+          "path": "00555_T_XB_Base_LB_Light_64x64.png",
+          "file_sha256": "f095ecaf824a392a04c146aedd98f631e22a73bd0d6cd8305ec1fc591688a578",
+          "image_id": "a093011b97bd774b54f4210edafca140bf4b935e93c2987c494f3702a0704f69",
+          "width": 64,
+          "height": 64,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_nameandtitleselection.bundle",
+            "serialized_file": "CAB-790f18c0efe69afb94c0dbd8b4bfe33d.sharedAssets",
+            "path_id": 78,
+            "texture_name": "T_XB_Base_LB_Light_64x64"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\38.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 29,
+      "image_id": "fca835507760f96af1b9804abcc34745ed3cfc5b422592b0830597b88b2431a5",
+      "region_id": "confirmed-fca835507760f96a-0",
+      "box": [
+        21.376,
+        25.088,
+        42.752,
+        38.784
+      ],
+      "sources": [
+        {
+          "path": "00556_T_XB_Base_RB_Light_64x64.png",
+          "file_sha256": "7d304ef121159dec748567017dacb4ebfb81a1a2d74e3a00f6a0f08bfee4d078",
+          "image_id": "fca835507760f96af1b9804abcc34745ed3cfc5b422592b0830597b88b2431a5",
+          "width": 64,
+          "height": 64,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_nameandtitleselection.bundle",
+            "serialized_file": "CAB-790f18c0efe69afb94c0dbd8b4bfe33d.sharedAssets",
+            "path_id": 79,
+            "texture_name": "T_XB_Base_RB_Light_64x64"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\22.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 63,
+      "image_id": "bc4b9113d24711774ad34d7616e396e0d70183c3c0509a680eb606089d611fb9",
+      "region_id": "confirmed-bc4b9113d2471177-0",
+      "box": [
+        0.0,
+        0.0,
+        2048.0,
+        699.0
+      ],
+      "sources": [
+        {
+          "path": "00582_title-logo.png",
+          "file_sha256": "3a5e953fced93ed75f0cfa3f4d61d45aa5f8f636c0e8cff562adadfe11c975e4",
+          "image_id": "bc4b9113d24711774ad34d7616e396e0d70183c3c0509a680eb606089d611fb9",
+          "width": 2048,
+          "height": 699,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_title.bundle",
+            "serialized_file": "CAB-2ee4bd3922cae124ad2d5d73f27eea46.sharedAssets",
+            "path_id": 107,
+            "texture_name": "title-logo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\32.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 64,
+      "image_id": "c6fc6507fc7aaae26e562e1d169353be57bc5004634750081c21bd65c9655383",
+      "region_id": "confirmed-c6fc6507fc7aaae2-0",
+      "box": [
+        37.248,
+        46.72,
+        88.448,
+        74.88
+      ],
+      "sources": [
+        {
+          "path": "00583_T_PC_Del_Light_128x128.png",
+          "file_sha256": "2f6cd5bcf1a808f13aeb63734daa78abff30358e6ba9eda4b8f7cb4e88239049",
+          "image_id": "c6fc6507fc7aaae26e562e1d169353be57bc5004634750081c21bd65c9655383",
+          "width": 128,
+          "height": 128,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_title.bundle",
+            "serialized_file": "CAB-2ee4bd3922cae124ad2d5d73f27eea46.sharedAssets",
+            "path_id": 109,
+            "texture_name": "T_PC_Del_Light_128x128"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "依据实际可见字形确认，与其它符号分别框取。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\60ba8f0270efd45dbc9027f383e60efe6b9170c40268ebb77a1cb20c6814b161\\44.png",
+        "package_hash": "65e97900a4a740e1916448934e4347d35bd34d41148f987da99d003437c8d21c"
+      }
+    },
+    {
+      "csv_row": 63,
+      "image_id": "d498a5d6036b88113fdbaaa9492bc8e6136c0f5c1d9c5768f2ec2eccc087aa7b",
+      "region_id": "confirmed-d498a5d6036b8811-0",
+      "box": [
+        0.0,
+        0.0,
+        826.0,
+        295.545
+      ],
+      "sources": [
+        {
+          "path": "00585_dummy_text.png",
+          "file_sha256": "7859e30053b62c12d68f4ff6b38828165b6b1dd3ed1c751848c96053dca71d69",
+          "image_id": "d498a5d6036b88113fdbaaa9492bc8e6136c0f5c1d9c5768f2ec2eccc087aa7b",
+          "width": 826,
+          "height": 1159,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/scenes_scenes_title.bundle",
+            "serialized_file": "CAB-2ee4bd3922cae124ad2d5d73f27eea46.sharedAssets",
+            "path_id": 111,
+            "texture_name": "dummy text"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\48.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 65,
+      "image_id": "ab9e38e4d15834968676ca4bd6d6214ac9a9c0dcdbe3592287c39fcb0100b2d0",
+      "region_id": "confirmed-ab9e38e4d1583496-0",
+      "box": [
+        314.368,
+        29.696,
+        372.736,
+        45.056
+      ],
+      "sources": [
+        {
+          "path": "00587_locationtokens.png",
+          "file_sha256": "df630466b3e539ea971cae8d6fb53ee45b0bb89873e5c7f83f5e076a0256971d",
+          "image_id": "ab9e38e4d15834968676ca4bd6d6214ac9a9c0dcdbe3592287c39fcb0100b2d0",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/storycraftingart_assets_all.bundle",
+            "serialized_file": "CAB-390305bd425ffa3be60244015731dc28",
+            "path_id": -6663620589248480538,
+            "texture_name": "locationtokens"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\22.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 66,
+      "image_id": "ab9e38e4d15834968676ca4bd6d6214ac9a9c0dcdbe3592287c39fcb0100b2d0",
+      "region_id": "confirmed-ab9e38e4d1583496-1",
+      "box": [
+        312.32,
+        41.984,
+        374.784,
+        56.32
+      ],
+      "sources": [
+        {
+          "path": "00587_locationtokens.png",
+          "file_sha256": "df630466b3e539ea971cae8d6fb53ee45b0bb89873e5c7f83f5e076a0256971d",
+          "image_id": "ab9e38e4d15834968676ca4bd6d6214ac9a9c0dcdbe3592287c39fcb0100b2d0",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/storycraftingart_assets_all.bundle",
+            "serialized_file": "CAB-390305bd425ffa3be60244015731dc28",
+            "path_id": -6663620589248480538,
+            "texture_name": "locationtokens"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\22.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "ab9e38e4d15834968676ca4bd6d6214ac9a9c0dcdbe3592287c39fcb0100b2d0",
+      "region_id": "confirmed-ab9e38e4d1583496-2",
+      "box": [
+        372.736,
+        23.552,
+        474.112,
+        44.032
+      ],
+      "sources": [
+        {
+          "path": "00587_locationtokens.png",
+          "file_sha256": "df630466b3e539ea971cae8d6fb53ee45b0bb89873e5c7f83f5e076a0256971d",
+          "image_id": "ab9e38e4d15834968676ca4bd6d6214ac9a9c0dcdbe3592287c39fcb0100b2d0",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/storycraftingart_assets_all.bundle",
+            "serialized_file": "CAB-390305bd425ffa3be60244015731dc28",
+            "path_id": -6663620589248480538,
+            "texture_name": "locationtokens"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\22.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "ab9e38e4d15834968676ca4bd6d6214ac9a9c0dcdbe3592287c39fcb0100b2d0",
+      "region_id": "confirmed-ab9e38e4d1583496-3",
+      "box": [
+        376.832,
+        38.912,
+        477.184,
+        57.344
+      ],
+      "sources": [
+        {
+          "path": "00587_locationtokens.png",
+          "file_sha256": "df630466b3e539ea971cae8d6fb53ee45b0bb89873e5c7f83f5e076a0256971d",
+          "image_id": "ab9e38e4d15834968676ca4bd6d6214ac9a9c0dcdbe3592287c39fcb0100b2d0",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/storycraftingart_assets_all.bundle",
+            "serialized_file": "CAB-390305bd425ffa3be60244015731dc28",
+            "path_id": -6663620589248480538,
+            "texture_name": "locationtokens"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\22.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "744a3d9d60cd6dd3fe4c191e16b33094875be30559029be25da3a32bdc26387c",
+      "region_id": "confirmed-744a3d9d60cd6dd3-0",
+      "box": [
+        293.888,
+        903.168,
+        518.144,
+        942.08
+      ],
+      "sources": [
+        {
+          "path": "00590_charactertokens2.png",
+          "file_sha256": "ce9629733dc3c2b984dbc3ba680abd8a9072b0da4a8395d38355e05fcb350dbc",
+          "image_id": "744a3d9d60cd6dd3fe4c191e16b33094875be30559029be25da3a32bdc26387c",
+          "width": 1024,
+          "height": 2048,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/storycraftingart_assets_all.bundle",
+            "serialized_file": "CAB-390305bd425ffa3be60244015731dc28",
+            "path_id": 2216504038313701952,
+            "texture_name": "charactertokens2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\46.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "744a3d9d60cd6dd3fe4c191e16b33094875be30559029be25da3a32bdc26387c",
+      "region_id": "confirmed-744a3d9d60cd6dd3-1",
+      "box": [
+        308.224,
+        923.648,
+        505.856,
+        962.56
+      ],
+      "sources": [
+        {
+          "path": "00590_charactertokens2.png",
+          "file_sha256": "ce9629733dc3c2b984dbc3ba680abd8a9072b0da4a8395d38355e05fcb350dbc",
+          "image_id": "744a3d9d60cd6dd3fe4c191e16b33094875be30559029be25da3a32bdc26387c",
+          "width": 1024,
+          "height": 2048,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/storycraftingart_assets_all.bundle",
+            "serialized_file": "CAB-390305bd425ffa3be60244015731dc28",
+            "path_id": 2216504038313701952,
+            "texture_name": "charactertokens2"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\46.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 67,
+      "image_id": "4e4c3a4000804137fa4106b82a4841f5c5fe918828a55a70d1df493e78560467",
+      "region_id": "confirmed-4e4c3a4000804137-0",
+      "box": [
+        39.936,
+        188.928,
+        279.04,
+        230.912
+      ],
+      "sources": [
+        {
+          "path": "00591_wardrobe_elements.png",
+          "file_sha256": "84be0e435c31325fd2d709cd30fb5af037fb6c8c12bd26e6a55142b0da9a6039",
+          "image_id": "4e4c3a4000804137fa4106b82a4841f5c5fe918828a55a70d1df493e78560467",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/uiart_assets_all.bundle",
+            "serialized_file": "CAB-96193ed86840387d5b4b1536a8eb9e25",
+            "path_id": -7417842773578253629,
+            "texture_name": "wardrobe elements"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\21.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 26,
+      "image_id": "6defcdba15d251b617f9fb4264466a13861382b284cf1d7b6526a08c6ab0e1ad",
+      "region_id": "confirmed-6defcdba15d251b6-0",
+      "box": [
+        22.784,
+        93.184,
+        109.312,
+        123.392
+      ],
+      "sources": [
+        {
+          "path": "00598_wardrobe_and_notebook_icons.png",
+          "file_sha256": "d8d415b6f0c73d300df85aeb965feaee8d55479a76c884a19645dd793cadabcd",
+          "image_id": "6defcdba15d251b617f9fb4264466a13861382b284cf1d7b6526a08c6ab0e1ad",
+          "width": 256,
+          "height": 512,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/uiart_assets_all.bundle",
+            "serialized_file": "CAB-96193ed86840387d5b4b1536a8eb9e25",
+            "path_id": 4185640840967042180,
+            "texture_name": "wardrobe and notebook icons"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐图或放大原像素核对了可见文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\c05a67f06c640875237856df7d0840fd32c94d1a1a98bb5c2ece14689385a637\\40.png",
+        "package_hash": "97c110559c70b9c1ab88d8529a2778c10dc5d3cf90099deb98d9dcd84c05297d"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "c565baa73e4f4ff9a8ee637e618f6430d01628a9d4fd49494494e32c05da328f",
+      "region_id": "confirmed-c565baa73e4f4ff9-0",
+      "box": [
+        721.92,
+        593.92,
+        1008.64,
+        686.08
+      ],
+      "sources": [
+        {
+          "path": "00601_storycrafting_elements.png",
+          "file_sha256": "6af931dc50563db2c428a2c288a06e4581a2072153f1d654032d40fb94e4b2dc",
+          "image_id": "c565baa73e4f4ff9a8ee637e618f6430d01628a9d4fd49494494e32c05da328f",
+          "width": 1024,
+          "height": 2048,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/uiart_assets_all.bundle",
+            "serialized_file": "CAB-96193ed86840387d5b4b1536a8eb9e25",
+            "path_id": 8551743712274872550,
+            "texture_name": "storycrafting elements"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\41.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    },
+    {
+      "csv_row": 68,
+      "image_id": "c565baa73e4f4ff9a8ee637e618f6430d01628a9d4fd49494494e32c05da328f",
+      "region_id": "confirmed-c565baa73e4f4ff9-1",
+      "box": [
+        630.784,
+        692.224,
+        945.152,
+        786.432
+      ],
+      "sources": [
+        {
+          "path": "00601_storycrafting_elements.png",
+          "file_sha256": "6af931dc50563db2c428a2c288a06e4581a2072153f1d654032d40fb94e4b2dc",
+          "image_id": "c565baa73e4f4ff9a8ee637e618f6430d01628a9d4fd49494494e32c05da328f",
+          "width": 1024,
+          "height": 2048,
+          "provenance": {
+            "asset": "StreamingAssets/aa/StandaloneWindows64/uiart_assets_all.bundle",
+            "serialized_file": "CAB-96193ed86840387d5b4b1536a8eb9e25",
+            "path_id": 8551743712274872550,
+            "texture_name": "storycrafting elements"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对了资源中的实际可见字形并按位置分区。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\b88e0e28d2d3e018fcb255c63d1a4c8a28324f80b314d41d5f34744883efbc1c\\41.png",
+        "package_hash": "b8ba21be362fd455e7d0007165d6c442662b72b845534a72aa225193a05223dd"
+      }
+    }
+  ],
+  "scan_hash": "16cbe4b055b3c194bdfa0088e50c2b9987fe2a3782ff836d2984b9c041b7956e",
+  "plan_hash": "d78b9435ebc211ab09b107235a535857116fd0839d4e86074c67f917c13b2aad",
+  "unresolved_image_ids": [],
+  "scope": "visually_confirmed_subset",
+  "human_approval": false
+}
