@@ -9,6 +9,8 @@ $lib = Join-Path $PSScriptRoot '../../../Tools/XUnity.AutoTranslator/libs/MonoMo
 [void][System.Reflection.Assembly]::LoadFrom((Resolve-Path -LiteralPath $lib).Path)
 $managed = Join-Path (Resolve-Path -LiteralPath $GameData).Path 'Managed'
 if ($Changes) {
+    . (Join-Path $PSScriptRoot 'relationship_display.ps1')
+    . (Join-Path $PSScriptRoot 'character_submission.ps1')
     if (-not $Output) { throw 'A target directory is required.' }
     $outputManaged = Join-Path $Output 'Managed'
     New-Item -ItemType Directory -Force -Path $outputManaged | Out-Null
@@ -33,6 +35,10 @@ if ($Changes) {
                     throw "Source string differs at $($row.method), index $($row.index)"
                 }
                 $instruction.Operand = [string]$row.translation
+            }
+            if ($assembly -ceq 'Assembly-CSharp.dll') {
+                Add-RelationshipDisplayTranslation $module
+                Add-CharacterSubmissionFix $module
             }
             $module.Write($target)
         } finally {

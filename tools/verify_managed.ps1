@@ -6,6 +6,8 @@ param(
 $ErrorActionPreference = 'Stop'
 $cecil = Join-Path $PSScriptRoot '../../../Tools/XUnity.AutoTranslator/libs/MonoMod/Mono.Cecil.dll'
 [void][System.Reflection.Assembly]::LoadFrom((Resolve-Path -LiteralPath $cecil).Path)
+. (Join-Path $PSScriptRoot 'relationship_display.ps1')
+. (Join-Path $PSScriptRoot 'character_submission.ps1')
 $managed = Join-Path (Resolve-Path -LiteralPath $Payload).Path 'Managed'
 $rows = Get-Content -LiteralPath $Expected -Raw -Encoding utf8 | ConvertFrom-Json
 foreach ($group in ($rows | Group-Object assembly)) {
@@ -31,6 +33,10 @@ foreach ($group in ($rows | Group-Object assembly)) {
                 throw "Localized managed string differs in $($row.method), index $($row.index)"
             }
         }
+        if ($group.Name -ceq 'Assembly-CSharp.dll') {
+            Test-RelationshipDisplayTranslation $module
+            Test-CharacterSubmissionFix $module
+        }
     } finally {
         $module.Dispose()
     }
@@ -51,4 +57,5 @@ try {
     $tmp.Dispose()
     $font.Dispose()
 }
-[pscustomobject]@{ managed_ui = $rows.Count; tmp_fallback_hook = $true } | ConvertTo-Json -Compress
+& (Join-Path $PSScriptRoot 'attic_state_guards.ps1') -Source (Join-Path $managed 'Failbetter.AtticHub.dll') -Verify
+[pscustomobject]@{ managed_ui = $rows.Count; tmp_fallback_hook = $true; relationship_display = $true; character_submission = $true; attic_state_guards = $true } | ConvertTo-Json -Compress

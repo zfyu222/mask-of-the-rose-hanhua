@@ -84,6 +84,7 @@ def main():
     for arg in ("payload", "originals", "release-links", "xdelta-zip", "xdelta-license"):
         parser.add_argument("--" + arg, type=Path, required=True)
     parser.add_argument("--release-date", required=True)
+    parser.add_argument("--changes", help="Player-facing changes for this version")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--stage-only", action="store_true",
                         help="Build and verify the encoded payload in a temporary local project directory")
@@ -95,6 +96,8 @@ def main():
     shared.check_custom_quality(PROJECT, pairs, GAME_VERSION, PLATFORM)
     dispatch = PROJECT / "Dispatch"
     version = shared.next_version(dispatch, "玫瑰假面")
+    if version != "1.0" and not (args.changes or "").strip():
+        parser.error("--changes is required for an update")
     zip_name = f"玫瑰假面_子非鱼汉化{version}.zip"
     archive = dispatch / zip_name
     stage = PROJECT / "_work/release-replay-stage" if args.stage_only else dispatch / "Files"
@@ -174,7 +177,7 @@ def main():
             uninstall="双击“卸载汉化.cmd”。",
             platform=PLATFORM, game_version=GAME_VERSION,
             coverage="简体中文剧情、界面、物品、故事编排，以及部分标题、徽章和招牌贴图。",
-            release_date=args.release_date, changes="首次发布",
+            release_date=args.release_date, changes=args.changes or "首次发布",
         )
         note = shared.make_guide(guide, version, shared.previous_changelog(dispatch, "玫瑰假面", version))
         _, _, note_body = note.split("\n", 2)

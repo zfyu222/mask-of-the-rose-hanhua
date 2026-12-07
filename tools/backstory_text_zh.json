@@ -1,0 +1,74 @@
+[
+  {
+    "file": "CAB-7cce47e86726fc3d48500a53887c2aca",
+    "path_id": -7212618176849723151,
+    "id": "TAILOR",
+    "field": "_content",
+    "source_sha256": "36e0472ad16219fb3c0aacd0bc9412c0448776934e26e2f56071a7a23b24a3a6",
+    "translation": "我家经营一家颇有抱负的裁缝铺。我们给顾客穿衣打扮，倒比给自己穿得体面。\n\n<i>店主与各界人士都有往来，不过出身大多较为卑微。他们或许也结识一些醉心艺术之人。</i>"
+  },
+  {
+    "file": "CAB-7cce47e86726fc3d48500a53887c2aca",
+    "path_id": -6387525563527016207,
+    "id": "GENTRY",
+    "field": "_content",
+    "source_sha256": "e2177ef5d27510303ac3849012845c18c1702eebacd8a3bdf8d4c08e9aba9059",
+    "translation": "我家在地表有一处庄园。父亲是治安官。如今这一切自然都遥不可及了。我不幸在坠落时身处伦敦，如今再也回不去了。不过，我在这里倒也有些门路。\n\n<i>乡绅阶层出入上流社会，也与警察交往。"
+  },
+  {
+    "file": "CAB-7cce47e86726fc3d48500a53887c2aca",
+    "path_id": -5013147788174110836,
+    "id": "DOCKWORKER",
+    "field": "_content",
+    "source_sha256": "0b309644a436e28b28889c3889ec6e6777b5c53090f573fdf086122320938b88",
+    "translation": "父亲在码头做工，负责卸船。叔父是水手。我们奉公守法，可朋友们却未必总是如此。\n\n<i>码头与工人阶级及罪犯都有往来。</i>"
+  },
+  {
+    "file": "CAB-7cce47e86726fc3d48500a53887c2aca",
+    "path_id": 121556623480394522,
+    "id": "SCHOLAR",
+    "field": "_content",
+    "source_sha256": "7ba7eb3795c225708b1a6152b43ffca0740215e81ec6b775a4b06e086e634e38",
+    "translation": "我研读秘传典籍：灵体的等级、天使的语言，以及创造的实际力量。\n\n<i>我在上层人士中有些朋友，也熟悉教会的行事方式——无论我是否认同。</i>"
+  },
+  {
+    "file": "CAB-7cce47e86726fc3d48500a53887c2aca",
+    "path_id": 121556623480394522,
+    "id": "SCHOLAR",
+    "field": "_lockedContent",
+    "source_sha256": "c7197a3498317bcf4397980c3b068db3932ddad8b0b89fb8b9d0060e46c73076",
+    "translation": "我研读秘传典籍：灵体的等级、天使的语言，以及创造的实际力量。\n\n<i><color #EC5A68>你必须通关游戏，才能在之后的游玩中解锁此背景。 </i>"
+  },
+  {
+    "file": "CAB-7cce47e86726fc3d48500a53887c2aca",
+    "path_id": 3465902549018646077,
+    "id": "HOUSEBREAKER",
+    "field": "_content",
+    "source_sha256": "d979b1792893061cc350e0eb047e64a2ee35bb8829101d8130522540eb85d444",
+    "translation": "我父亲是入室盗贼，他父亲曾是拦路劫匪。我们家道中落，不再骑马作案。后来，父亲被捕了。\n\n<i>这段经历带来了一些门路，虽说其中有些并不友善，法律两边皆是如此。</i>"
+  },
+  {
+    "file": "CAB-7cce47e86726fc3d48500a53887c2aca",
+    "path_id": 3465902549018646077,
+    "id": "HOUSEBREAKER",
+    "field": "_lockedContent",
+    "source_sha256": "bbe4c36fcee3f95daebf313b25cd5b85b99900eae207ff8192f11162745773b8",
+    "translation": "我父亲是入室盗贼，他父亲曾是拦路劫匪。我们家道中落，不再骑马作案。后来，父亲被捕了。\n\n<i><color #EC5A68>你必须通关游戏，才能在之后的游玩中解锁此背景。 </i>"
+  },
+  {
+    "file": "CAB-7cce47e86726fc3d48500a53887c2aca",
+    "path_id": 5025821700822458863,
+    "id": "UNDERTAKER",
+    "field": "_content",
+    "source_sha256": "95a7458ffbe4dda6d6ea0ef70264434777b786b2cf5d2dfbe3c6ca70de0211f0",
+    "translation": "我家世代经营殡葬生意。关于如何备置灵车、雇请送葬者，以及为遗体穿衣，我们无所不知。\n\n<i>殡葬业者多少有些上流社会的人脉，也认识不少牧师。</i>"
+  },
+  {
+    "file": "CAB-7cce47e86726fc3d48500a53887c2aca",
+    "path_id": 5025821700822458863,
+    "id": "UNDERTAKER",
+    "field": "_lockedContent",
+    "source_sha256": "8227bae9417852ee30da34f72fea974841643143a0516f80b4d911e0db0e8bff",
+    "translation": "我家世代经营殡葬生意。关于如何备置灵车、雇请送葬者，以及为遗体穿衣，我们无所不知。\n\n<i><color #EC5A68>你必须通关游戏，才能在之后的游玩中解锁此背景。 </i>"
+  }
+]
